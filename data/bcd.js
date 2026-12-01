@@ -3735,6 +3735,48 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-animations-2/#dom-animationevent-animation"
     ]
   },
+  "api.Element.ariaBrailleLabel": {
+    "parent_feature": "aria-attribute-reflection",
+    "parent_feature_name": "ARIA attribute reflection",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "107",
+        "chrome_android": "107",
+        "edge": "107",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/aria/#accessibilityroleandproperties-correspondence"
+    ]
+  },
+  "api.Element.ariaBrailleRoleDescription": {
+    "parent_feature": "aria-attribute-reflection",
+    "parent_feature_name": "ARIA attribute reflection",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "107",
+        "chrome_android": "107",
+        "edge": "107",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/aria/#accessibilityroleandproperties-correspondence"
+    ]
+  },
   "api.Element.ariaDescription": {
     "parent_feature": "aria-attribute-reflection",
     "parent_feature_name": "ARIA attribute reflection",
@@ -3751,6 +3793,48 @@ export const bcdKeys = {
         "firefox_android": "119",
         "safari": "17.4",
         "safari_ios": "17.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/aria/#accessibilityroleandproperties-correspondence"
+    ]
+  },
+  "api.ElementInternals.ariaBrailleLabel": {
+    "parent_feature": "aria-attribute-reflection",
+    "parent_feature_name": "ARIA attribute reflection",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "107",
+        "chrome_android": "107",
+        "edge": "107",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/aria/#accessibilityroleandproperties-correspondence"
+    ]
+  },
+  "api.ElementInternals.ariaBrailleRoleDescription": {
+    "parent_feature": "aria-attribute-reflection",
+    "parent_feature_name": "ARIA attribute reflection",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "107",
+        "chrome_android": "107",
+        "edge": "107",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
@@ -4483,6 +4567,27 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-position-4/#backdrop"
     ]
   },
+  "css.properties.backdrop-filter": {
+    "parent_feature": "backdrop-filter",
+    "parent_feature_name": "backdrop-filter",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "76",
+        "chrome_android": "76",
+        "edge": "79",
+        "firefox": "103",
+        "firefox_android": "103",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/filter-effects-2/#BackdropFilterProperty"
+    ]
+  },
   "css.properties.background-clip.border-area": {
     "parent_feature": "background-clip-border-area",
     "parent_feature_name": "background-clip: border-area",
@@ -4744,6 +4849,27 @@ export const bcdKeys = {
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/canvas.html#2dcontext"
+    ]
+  },
+  "api.HTMLCanvasElement.getContext.2d_context.options_willReadFrequently_parameter": {
+    "parent_feature": "canvas-2d-willreadfrequently",
+    "parent_feature_name": "willReadFrequently",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "99",
+        "chrome_android": "99",
+        "edge": "99",
+        "firefox": "28",
+        "firefox_android": "28",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
     ]
   },
   "api.CanvasPaintEvent": {
@@ -5671,52 +5797,1838 @@ export const bcdKeys = {
       "https://httpwg.org/specs/rfc9842.html"
     ]
   },
-  "api.ReportingObserver.ReportingObserver.options_parameter.types_property.connection-allowlist": {
-    "parent_feature": "connection-allowlists",
-    "parent_feature_name": "Connection allowlists",
-    "parent_feature_baseline": false,
+  "api.ContentVisibilityAutoStateChangeEvent": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
       "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
+        "chrome": "108",
+        "chrome_android": "108",
+        "edge": "108",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
-      "https://wicg.github.io/connection-allowlists/"
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
     ]
   },
-  "http.headers.Connection-Allowlist": {
-    "parent_feature": "connection-allowlists",
-    "parent_feature_name": "Connection allowlists",
-    "parent_feature_baseline": false,
+  "api.ContentVisibilityAutoStateChangeEvent.ContentVisibilityAutoStateChangeEvent": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
       "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
+        "chrome": "108",
+        "chrome_android": "108",
+        "edge": "108",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
-      "https://wicg.github.io/connection-allowlists/"
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
     ]
   },
-  "http.headers.Connection-Allowlist-Report-Only": {
-    "parent_feature": "connection-allowlists",
-    "parent_feature_name": "Connection allowlists",
+  "api.ContentVisibilityAutoStateChangeEvent.skipped": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "108",
+        "chrome_android": "108",
+        "edge": "108",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
+    ]
+  },
+  "api.Element.contentvisibilityautostatechange_event": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "108",
+        "chrome_android": "108",
+        "edge": "108",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
+    ]
+  },
+  "css.properties.content-visibility": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "85",
+        "chrome_android": "85",
+        "edge": "85",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
+    ]
+  },
+  "css.properties.content-visibility.hidden": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "85",
+        "chrome_android": "85",
+        "edge": "85",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
+    ]
+  },
+  "css.properties.content-visibility.visible": {
+    "parent_feature": "content-visibility",
+    "parent_feature_name": "content-visibility",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "85",
+        "chrome_android": "85",
+        "edge": "85",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-contain-2/#content-visibility"
+    ]
+  },
+  "api.Navigator.cookieEnabled": {
+    "parent_feature": "cookie-enabled",
+    "parent_feature_name": "cookieEnabled",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "1",
+        "chrome_android": "18",
+        "edge": "12",
+        "firefox": "1",
+        "firefox_android": "4",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/system-state.html#cookies"
+    ]
+  },
+  "css.properties.corner": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
     "parent_feature_baseline": false,
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
+        "chrome": "preview"
       }
     },
     "spec": [
-      "https://wicg.github.io/connection-allowlists/"
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-end.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-block-start.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-left.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom-right.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-bottom.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-end.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-end-start.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-end.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-inline-start.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-left.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-right.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-end.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-start-start.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-left.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top-right.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner-top.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner.bevel": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner.notch": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner.round": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner.scoop": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner.square": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ]
+  },
+  "css.properties.corner.squircle": {
+    "parent_feature": "corner",
+    "parent_feature_name": "corner",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
     ]
   },
   "css.properties.corner-block-end-shape": {
@@ -11093,22 +13005,63 @@ export const bcdKeys = {
       "https://open-ui.org/components/customizableselect/"
     ]
   },
-  "api.HTMLTemplateElement.shadowRootMode": {
+  "api.HTMLTemplateElement.shadowRootClonable": {
     "parent_feature": "declarative-shadow-dom",
     "parent_feature_name": "Declarative shadow DOM",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-08-20",
-      "baseline_low_date": "2024-02-20",
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
       "support": {
-        "chrome": "111",
-        "chrome_android": "111",
-        "edge": "111",
+        "chrome": "124",
+        "chrome_android": "124",
+        "edge": "124",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
+    ]
+  },
+  "api.HTMLTemplateElement.shadowRootDelegatesFocus": {
+    "parent_feature": "declarative-shadow-dom",
+    "parent_feature_name": "Declarative shadow DOM",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "123",
+        "chrome_android": "123",
+        "edge": "123",
         "firefox": "123",
         "firefox_android": "123",
-        "safari": "16.4",
-        "safari_ios": "16.4"
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
+    ]
+  },
+  "api.HTMLTemplateElement.shadowRootSerializable": {
+    "parent_feature": "declarative-shadow-dom",
+    "parent_feature_name": "Declarative shadow DOM",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
@@ -11136,60 +13089,109 @@ export const bcdKeys = {
       "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
     ]
   },
-  "html.elements.template.shadowrootmode": {
+  "html.elements.template.shadowrootclonable": {
     "parent_feature": "declarative-shadow-dom",
     "parent_feature_name": "Declarative shadow DOM",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-08-20",
-      "baseline_low_date": "2024-02-20",
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
       "support": {
-        "chrome": "111",
-        "chrome_android": "111",
-        "edge": "111",
-        "firefox": "123",
-        "firefox_android": "123",
-        "safari": "16.4",
-        "safari_ios": "16.4"
+        "chrome": "124",
+        "chrome_android": "124",
+        "edge": "124",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
     ]
   },
-  "api.DeviceMotionEvent.requestPermission_static": {
-    "parent_feature": "device-orientation-events",
-    "parent_feature_name": "Device orientation events",
+  "html.elements.template.shadowrootdelegatesfocus": {
+    "parent_feature": "declarative-shadow-dom",
+    "parent_feature_name": "Declarative shadow DOM",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
       "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152",
-        "safari_ios": "14.5"
+        "chrome": "123",
+        "chrome_android": "123",
+        "edge": "123",
+        "firefox": "123",
+        "firefox_android": "123",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
-      "https://w3c.github.io/deviceorientation/"
+      "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
     ]
   },
-  "api.DeviceOrientationEvent.requestPermission_static": {
-    "parent_feature": "device-orientation-events",
-    "parent_feature_name": "Device orientation events",
+  "html.elements.template.shadowrootserializable": {
+    "parent_feature": "declarative-shadow-dom",
+    "parent_feature_name": "Declarative shadow DOM",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
       "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152",
-        "safari_ios": "14.5"
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
-      "https://w3c.github.io/deviceorientation/"
+      "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
+    ]
+  },
+  "api.HTMLDetailsElement.name": {
+    "parent_feature": "details-name",
+    "parent_feature_name": "Mutually exclusive <details> elements",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/interactive-elements.html#attr-details-name"
+    ]
+  },
+  "html.elements.details.name": {
+    "parent_feature": "details-name",
+    "parent_feature_name": "Mutually exclusive <details> elements",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/interactive-elements.html#attr-details-name"
     ]
   },
   "api.HTMLDialogElement.closedBy": {
@@ -12412,6 +14414,22 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-align-3/#valdef-self-position-flow-start"
     ]
   },
+  "http.headers.Permissions-Policy.focus-without-user-activation": {
+    "parent_feature": "focus-without-user-activation",
+    "parent_feature_name": "focus-without-user-activation permissions policy",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/infrastructure.html#focus-without-user-activation-feature"
+    ]
+  },
   "api.FontFace.ascentOverride": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
@@ -13224,6 +15242,48 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-mixins-1/#function-rule"
     ]
   },
+  "api.GeolocationCoordinates.toJSON": {
+    "parent_feature": "geolocation",
+    "parent_feature_name": "Geolocation API",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "126",
+        "chrome_android": "126",
+        "edge": "126",
+        "firefox": "129",
+        "firefox_android": "129",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/geolocation/"
+    ]
+  },
+  "api.GeolocationPosition.toJSON": {
+    "parent_feature": "geolocation",
+    "parent_feature_name": "Geolocation API",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "126",
+        "chrome_android": "126",
+        "edge": "126",
+        "firefox": "129",
+        "firefox_android": "129",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/geolocation/"
+    ]
+  },
   "api.IDBIndex.getAllRecords": {
     "parent_feature": "getallrecords",
     "parent_feature_name": "IndexedDB getAllRecords()",
@@ -13264,6 +15324,48 @@ export const bcdKeys = {
     "spec": [
       "https://w3c.github.io/IndexedDB/#dom-idbindex-getallrecords",
       "https://w3c.github.io/IndexedDB/#dom-idbobjectstore-getallrecords"
+    ]
+  },
+  "api.Element.getHTML": {
+    "parent_feature": "gethtml",
+    "parent_feature_name": "getHTML()",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#html-serialization-methods"
+    ]
+  },
+  "api.ShadowRoot.getHTML": {
+    "parent_feature": "gethtml",
+    "parent_feature_name": "getHTML()",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#html-serialization-methods"
     ]
   },
   "api.Navigator.globalPrivacyControl": {
@@ -13757,6 +15859,27 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-highlight-api-1/#dom-highlightregistry-highlightsfrompoint"
+    ]
+  },
+  "css.types.color.hsl.mixed_type_parameters": {
+    "parent_feature": "hsl",
+    "parent_feature_name": "HSL",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "121",
+        "chrome_android": "121",
+        "edge": "121",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-4/#the-hsl-notation"
     ]
   },
   "api.CharacterData.afterHTML": {
@@ -14527,6 +16650,27 @@ export const bcdKeys = {
       "https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#dom-parsing-and-serialization"
     ]
   },
+  "css.types.color.hwb.mixed_type_parameters": {
+    "parent_feature": "hwb",
+    "parent_feature_name": "HWB",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "121",
+        "chrome_android": "121",
+        "edge": "121",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-4/#the-hwb-notation"
+    ]
+  },
   "css.properties.hyphenate-limit-chars": {
     "parent_feature": "hyphenate-limit-chars",
     "parent_feature_name": "Hyphenate limit chars",
@@ -14595,6 +16739,27 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-text-4/#propdef-hyphenate-limit-lines"
+    ]
+  },
+  "css.properties.hyphens.language_czech": {
+    "parent_feature": "hyphens",
+    "parent_feature_name": "Hyphenation",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "112",
+        "chrome_android": "112",
+        "edge": "112",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "17",
+        "safari_ios": "17"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-3/#hyphens-property"
     ]
   },
   "css.types.if": {
@@ -15570,6 +17735,174 @@ export const bcdKeys = {
     "spec": [
       "https://drafts.csswg.org/selectors-4/#resource-pseudos",
       "https://html.spec.whatwg.org/multipage/semantics-other.html#pseudo-classes"
+    ]
+  },
+  "css.properties.offset-path.basic_shape": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.border-box": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.content-box": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.fill-box": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.none": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "80",
+        "chrome_android": "80",
+        "edge": "80",
+        "firefox": "72",
+        "firefox_android": "79",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.padding-box": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.stroke-box": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
+    ]
+  },
+  "css.properties.offset-path.view-box": {
+    "parent_feature": "motion-path",
+    "parent_feature_name": "Motion path",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "116",
+        "chrome_android": "116",
+        "edge": "116",
+        "firefox": "122",
+        "firefox_android": "122",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/motion-1/"
     ]
   },
   "api.NavigationPrecommitController": {
@@ -17840,74 +20173,6 @@ export const bcdKeys = {
       "https://streams.spec.whatwg.org/#rs-from"
     ]
   },
-  "api.Element.attachShadow.options_referenceTarget_parameter": {
-    "parent_feature": "referencetarget",
-    "parent_feature_name": "Reference target",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://github.com/whatwg/dom/pull/1353",
-      "https://github.com/whatwg/html/pull/10995"
-    ]
-  },
-  "api.HTMLTemplateElement.shadowRootReferenceTarget": {
-    "parent_feature": "referencetarget",
-    "parent_feature_name": "Reference target",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://github.com/whatwg/dom/pull/1353",
-      "https://github.com/whatwg/html/pull/10995"
-    ]
-  },
-  "api.ShadowRoot.referenceTarget": {
-    "parent_feature": "referencetarget",
-    "parent_feature_name": "Reference target",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://github.com/whatwg/dom/pull/1353",
-      "https://github.com/whatwg/html/pull/10995"
-    ]
-  },
-  "html.elements.template.shadowrootreferencetarget": {
-    "parent_feature": "referencetarget",
-    "parent_feature_name": "Reference target",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://github.com/whatwg/dom/pull/1353",
-      "https://github.com/whatwg/html/pull/10995"
-    ]
-  },
   "javascript.regular_expressions.named_capturing_group.duplicate_named_capturing_groups": {
     "parent_feature": "regexp",
     "parent_feature_name": "Regular expressions",
@@ -18160,6 +20425,69 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-color-5/#relative-colors"
     ]
   },
+  "css.types.color.color.relative_syntax": {
+    "parent_feature": "relative-color",
+    "parent_feature_name": "Relative colors",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "119",
+        "chrome_android": "119",
+        "edge": "119",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
+  "css.types.color.hsl.relative_syntax": {
+    "parent_feature": "relative-color",
+    "parent_feature_name": "Relative colors",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
+  "css.types.color.hwb.relative_syntax": {
+    "parent_feature": "relative-color",
+    "parent_feature_name": "Relative colors",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
   "css.types.color.lab.relative_syntax": {
     "parent_feature": "relative-color",
     "parent_feature_name": "Relative colors",
@@ -18175,6 +20503,27 @@ export const bcdKeys = {
         "firefox_android": "128",
         "safari": "16.4",
         "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
+  "css.types.color.lch.relative_syntax": {
+    "parent_feature": "relative-color",
+    "parent_feature_name": "Relative colors",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "119",
+        "chrome_android": "119",
+        "edge": "119",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
@@ -18200,6 +20549,69 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
+  "css.types.color.oklch.relative_syntax": {
+    "parent_feature": "relative-color",
+    "parent_feature_name": "Relative colors",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "122",
+        "chrome_android": "122",
+        "edge": "122",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
+  "css.types.color.rgb.relative_syntax": {
+    "parent_feature": "relative-color",
+    "parent_feature_name": "Relative colors",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "122",
+        "chrome_android": "122",
+        "edge": "122",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-5/#relative-colors"
+    ]
+  },
+  "http.headers.Reporting-Endpoints": {
+    "parent_feature": "reporting",
+    "parent_feature_name": "Reporting API",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "96",
+        "chrome_android": "96",
+        "edge": "96",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/reporting/"
     ]
   },
   "javascript.builtins.ArrayBuffer.ArrayBuffer.maxByteLength_option": {
@@ -18493,6 +20905,27 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-cascade-5/#revert-rule-keyword"
+    ]
+  },
+  "css.types.color.rgb.mixed_type_parameters": {
+    "parent_feature": "rgb",
+    "parent_feature_name": "RGB",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "122",
+        "chrome_android": "122",
+        "edge": "122",
+        "firefox": "113",
+        "firefox_android": "113",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-color-4/#rgb-functions"
     ]
   },
   "css.types.mod": {
@@ -19659,6 +22092,48 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-scroll-snap-1/#valdef-scroll-snap-type-pair"
     ]
   },
+  "api.HTMLInputElement.selectionchange_event": {
+    "parent_feature": "selection-api",
+    "parent_feature_name": "Selection",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "127",
+        "chrome_android": "127",
+        "edge": "127",
+        "firefox": "92",
+        "firefox_android": "92",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/selection-api/"
+    ]
+  },
+  "api.HTMLTextAreaElement.selectionchange_event": {
+    "parent_feature": "selection-api",
+    "parent_feature_name": "Selection",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "127",
+        "chrome_android": "127",
+        "edge": "127",
+        "firefox": "92",
+        "firefox_android": "92",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/selection-api/"
+    ]
+  },
   "http.headers.Service-Worker-Navigation-Preload": {
     "parent_feature": "service-workers",
     "parent_feature_name": "Service workers",
@@ -19901,6 +22376,27 @@ export const bcdKeys = {
       "https://dom.spec.whatwg.org/#shadow-trees"
     ]
   },
+  "api.Element.attachShadow.options_serializable_parameter": {
+    "parent_feature": "shadow-dom",
+    "parent_feature_name": "Shadow DOM",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://dom.spec.whatwg.org/#shadow-trees"
+    ]
+  },
   "api.ShadowRoot.clonable": {
     "parent_feature": "shadow-dom",
     "parent_feature_name": "Shadow DOM",
@@ -19917,6 +22413,27 @@ export const bcdKeys = {
         "firefox_android": "123",
         "safari": "17.4",
         "safari_ios": "17.4"
+      }
+    },
+    "spec": [
+      "https://dom.spec.whatwg.org/#shadow-trees"
+    ]
+  },
+  "api.ShadowRoot.serializable": {
+    "parent_feature": "shadow-dom",
+    "parent_feature_name": "Shadow DOM",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "125",
+        "chrome_android": "125",
+        "edge": "125",
+        "firefox": "128",
+        "firefox_android": "128",
+        "safari": "18",
+        "safari_ios": "18"
       }
     },
     "spec": [
@@ -19957,48 +22474,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/input.html#dom-input-showpicker"
-    ]
-  },
-  "css.types.sibling-count": {
-    "parent_feature": "sibling-count",
-    "parent_feature_name": "sibling-count() and sibling-index()",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "26.2",
-        "safari_ios": "26.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-values-5/#tree-counting"
-    ]
-  },
-  "css.types.sibling-index": {
-    "parent_feature": "sibling-count",
-    "parent_feature_name": "sibling-count() and sibling-index()",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "26.2",
-        "safari_ios": "26.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-values-5/#tree-counting"
     ]
   },
   "api.Request.destination.speculationrules": {
@@ -26885,195 +29360,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-text-4/#text-autospace-property"
     ]
   },
-  "css.properties.text-box": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-edge": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-edge.auto": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-trim": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-trim.none": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-trim.trim-both": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-trim.trim-end": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box-trim.trim-start": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
-  "css.properties.text-box.normal": {
-    "parent_feature": "text-box",
-    "parent_feature_name": "text-box",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "18.2",
-        "safari_ios": "18.2"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-inline-3/#leading-trim"
-    ]
-  },
   "css.properties.text-decoration-thickness.percentage": {
     "parent_feature": "text-decoration",
     "parent_feature_name": "text-decoration",
@@ -27516,6 +29802,27 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-transitions-2/"
+    ]
+  },
+  "api.URL.parse_static": {
+    "parent_feature": "url",
+    "parent_feature_name": "URL",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "126",
+        "chrome_android": "126",
+        "edge": "126",
+        "firefox": "126",
+        "firefox_android": "126",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://url.spec.whatwg.org/"
     ]
   },
   "css.properties.user-select": {
@@ -27961,6 +30268,48 @@ export const bcdKeys = {
     },
     "spec": [
       "https://github.com/WebAssembly/relaxed-simd/blob/main/proposals/relaxed-simd/Overview.md"
+    ]
+  },
+  "webassembly.instructions.ref_as_non_null": {
+    "parent_feature": "wasm-typed-fun-refs",
+    "parent_feature_name": "Typed function references (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "119",
+        "chrome_android": "119",
+        "edge": "119",
+        "firefox": "120",
+        "firefox_android": "120",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/function-references/core/bikeshed/"
+    ]
+  },
+  "webassembly.typedFunctionReferences": {
+    "parent_feature": "wasm-typed-fun-refs",
+    "parent_feature_name": "Typed function references (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-16",
+      "support": {
+        "chrome": "119",
+        "chrome_android": "119",
+        "edge": "119",
+        "firefox": "120",
+        "firefox_android": "120",
+        "safari": "18",
+        "safari_ios": "18"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/function-references/core/bikeshed/"
     ]
   },
   "webassembly.instructions.add128": {
@@ -28545,6 +30894,489 @@ export const bcdKeys = {
       "https://w3c.github.io/webcodecs/"
     ]
   },
+  "api.VideoColorSpace": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoColorSpace.VideoColorSpace": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "17",
+        "safari_ios": "17"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoColorSpace.fullRange": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoColorSpace.matrix": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoColorSpace.primaries": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoColorSpace.toJSON": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoColorSpace.transfer": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.VideoFrame": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.allocationSize": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.clone": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.close": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.codedHeight": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.codedRect": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.codedWidth": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.colorSpace": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.copyTo": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.displayHeight": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.displayWidth": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.duration": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.format": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.timestamp": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
+  "api.VideoFrame.visibleRect": {
+    "parent_feature": "webcodecs",
+    "parent_feature_name": "WebCodecs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-09-03",
+      "support": {
+        "chrome": "94",
+        "chrome_android": "94",
+        "edge": "94",
+        "firefox": "130",
+        "firefox_android": "130",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webcodecs/"
+    ]
+  },
   "webdriver.bidi.browsingContext.domContentLoaded_event.userContext_parameter": {
     "parent_feature": "webdriver-bidi",
     "parent_feature_name": "WebDriver BiDi",
@@ -28776,22 +31608,6 @@ export const bcdKeys = {
       "https://gpuweb.github.io/gpuweb/"
     ]
   },
-  "api.GPUSupportedFeatures.feature_subgroup-size-control": {
-    "parent_feature": "webgpu",
-    "parent_feature_name": "WebGPU",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://gpuweb.github.io/gpuweb/"
-    ]
-  },
   "api.GPUSupportedFeatures.feature_subgroups": {
     "parent_feature": "webgpu-subgroups",
     "parent_feature_name": "WebGPU subgroups",
@@ -28832,21 +31648,21 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-pc/"
     ]
   },
-  "api.RTCDtlsTransport.error_event": {
+  "api.RTCDataChannel.binaryType.blob_value": {
     "parent_feature": "webrtc",
     "parent_feature_name": "WebRTC",
     "parent_feature_baseline": "high",
     "status": {
       "baseline": "low",
-      "baseline_low_date": "2026-08-18",
+      "baseline_low_date": "2024-09-19",
       "support": {
-        "chrome": "72",
-        "chrome_android": "72",
-        "edge": "12",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "15.4",
-        "safari_ios": "15.4"
+        "chrome": "129",
+        "chrome_android": "129",
+        "edge": "129",
+        "firefox": "22",
+        "firefox_android": "24",
+        "safari": "11",
+        "safari_ios": "11"
       }
     },
     "spec": [
@@ -29161,48 +31977,6 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-pc/"
     ]
   },
-  "api.RTCIceTransport.getSelectedCandidatePair": {
-    "parent_feature": "webrtc",
-    "parent_feature_name": "WebRTC",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "75",
-        "chrome_android": "75",
-        "edge": "79",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "16.4",
-        "safari_ios": "16.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
-  "api.RTCIceTransport.selectedcandidatepairchange_event": {
-    "parent_feature": "webrtc",
-    "parent_feature_name": "WebRTC",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "75",
-        "chrome_android": "75",
-        "edge": "79",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "16.4",
-        "safari_ios": "16.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
   "api.RTCIceTransport.state": {
     "parent_feature": "webrtc",
     "parent_feature_name": "WebRTC",
@@ -29310,27 +32084,6 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-pc/"
     ]
   },
-  "api.RTCRtpReceiver.getParameters.return_object_property_rtcp": {
-    "parent_feature": "webrtc",
-    "parent_feature_name": "WebRTC",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "69",
-        "chrome_android": "69",
-        "edge": "79",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "15",
-        "safari_ios": "15"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
   "api.RTCRtpReceiver.jitterBufferTarget": {
     "parent_feature": "webrtc",
     "parent_feature_name": "WebRTC",
@@ -29373,27 +32126,6 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-pc/"
     ]
   },
-  "api.RTCRtpSender.getParameters.return_object_property_rtcp": {
-    "parent_feature": "webrtc",
-    "parent_feature_name": "WebRTC",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "69",
-        "chrome_android": "69",
-        "edge": "79",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "15",
-        "safari_ios": "15"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
   "api.RTCRtpSender.setParameters.parameters_codecs_parameter": {
     "parent_feature": "webrtc",
     "parent_feature_name": "WebRTC",
@@ -29409,27 +32141,6 @@ export const bcdKeys = {
         "firefox_android": "128",
         "safari": "12.1",
         "safari_ios": "12.2"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
-  "api.RTCRtpSender.setParameters.parameters_rtcp_parameter": {
-    "parent_feature": "webrtc",
-    "parent_feature_name": "WebRTC",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "69",
-        "chrome_android": "69",
-        "edge": "79",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "15",
-        "safari_ios": "15"
       }
     },
     "spec": [
@@ -29455,168 +32166,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.base64Certificate": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.fingerprint": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.fingerprintAlgorithm": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.id": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.issuerCertificateId": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "154",
-        "firefox_android": "154"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.timestamp": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_certificate.type": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
     ]
   },
   "api.RTCStatsReport.type_media-source.audioLevel": {
@@ -29667,126 +32216,6 @@ export const bcdKeys = {
         "edge": "80",
         "firefox": "162",
         "firefox_android": "162"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_transport.bytesReceived": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_transport.bytesSent": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_transport.localCertificateId": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_transport.packetsReceived": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "86",
-        "chrome_android": "86",
-        "edge": "86",
-        "firefox": "154",
-        "firefox_android": "154"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_transport.packetsSent": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "86",
-        "chrome_android": "86",
-        "edge": "86",
-        "firefox": "154",
-        "firefox_android": "154"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
-  "api.RTCStatsReport.type_transport.remoteCertificateId": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-08-18",
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "154",
-        "firefox_android": "154",
-        "safari": "13.1",
-        "safari_ios": "13.4"
       }
     },
     "spec": [
@@ -30279,51 +32708,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-text-4/#white-space-trim"
-    ]
-  },
-  "css.properties.window-drag": {
-    "parent_feature": "window-drag",
-    "parent_feature_name": "window-drag",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-ui-4/#window-drag"
-    ]
-  },
-  "css.properties.window-drag.move": {
-    "parent_feature": "window-drag",
-    "parent_feature_name": "window-drag",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-ui-4/#window-drag"
-    ]
-  },
-  "css.properties.window-drag.none": {
-    "parent_feature": "window-drag",
-    "parent_feature_name": "window-drag",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "152",
-        "edge": "152"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-ui-4/#window-drag"
     ]
   },
   "css.properties.word-break.auto-phrase": {

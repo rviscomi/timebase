@@ -8038,8 +8038,22 @@ export const features = {
       }
     }
   },
+  "corner": {
+    "description_html": "The <code>corner</code> CSS property sets an element's corner shape and border radius. It's a shorthand for many properties that shape and size single corners (as in <code>corner-top-left</code> or <code>corner-start-start</code>) and corners of a side (as in <code>corner-top</code> or <code>corner-inline-start</code>).",
+    "kind": "feature",
+    "name": "corner",
+    "spec": [
+      "https://drafts.csswg.org/css-borders-4/#corner-shorthands"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "preview"
+      }
+    }
+  },
   "corner-shape": {
-    "description_html": "The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.",
+    "description_html": "The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).",
     "kind": "feature",
     "name": "corner-shape",
     "spec": [
@@ -11112,6 +11126,22 @@ export const features = {
         "firefox_android": "52",
         "safari": "10.1",
         "safari_ios": "10.3"
+      }
+    }
+  },
+  "focus-without-user-activation": {
+    "description_html": "The <code>focus-without-user-activation</code> permissions policy controls whether embedded documents can take focus programmatically without a user gesture. When the policy is disabled to prevent unwanted focus stealing, embedded focusing, such as <code>autofocus</code> or <code>window.focus()</code>, is blocked.",
+    "kind": "feature",
+    "name": "focus-without-user-activation permissions policy",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/infrastructure.html#focus-without-user-activation-feature"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
       }
     }
   },
@@ -16275,7 +16305,14 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {}
+      "support": {
+        "chrome": "155",
+        "chrome_android": "155",
+        "edge": "155",
+        "firefox": "preview",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
     }
   },
   "mark": {
