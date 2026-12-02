@@ -33,7 +33,7 @@
   },
   "app-launch-handler": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/190",
-    "votes": 13
+    "votes": 28
   },
   "app-migration": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/563",
@@ -625,7 +625,7 @@
   },
   "install": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/522",
-    "votes": 20
+    "votes": 21
   },
   "interaction-contentful-paint": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/910",
@@ -669,7 +669,7 @@
   },
   "jpegxl": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/215",
-    "votes": 538
+    "votes": 539
   },
   "justify-self-block": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/442",
@@ -745,7 +745,7 @@
   },
   "margin-trim": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/201",
-    "votes": 46
+    "votes": 47
   },
   "marker": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/128",
@@ -1185,7 +1185,7 @@
   },
   "temporal": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/291",
-    "votes": 285
+    "votes": 286
   },
   "text-autospace": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/284",
