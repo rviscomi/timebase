@@ -97,7 +97,7 @@
   },
   "barcode": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/121",
-    "votes": 19
+    "votes": 20
   },
   "baseline-source": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/192",
@@ -437,7 +437,7 @@
   },
   "flexbox-flex-wrap-balance": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/906",
-    "votes": 25
+    "votes": 27
   },
   "flow-start-flow-end": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/987",
@@ -773,7 +773,7 @@
   },
   "meta-text-scale": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/517",
-    "votes": 10
+    "votes": 11
   },
   "meta-theme-color": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/145",
@@ -885,7 +885,7 @@
   },
   "periodic-background-sync": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/380",
-    "votes": 15
+    "votes": 16
   },
   "permissions-policy": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/479",

@@ -5671,7 +5671,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5688,7 +5689,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5705,7 +5707,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5722,7 +5725,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5739,7 +5743,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5756,7 +5761,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5773,7 +5779,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5790,7 +5797,8 @@ export const bcdKeys = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     },
     "spec": [
@@ -5972,7 +5980,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -5986,7 +5996,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6000,7 +6012,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6014,7 +6028,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6028,7 +6044,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6042,7 +6060,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6056,7 +6076,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6070,7 +6092,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6084,7 +6108,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6098,7 +6124,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6112,7 +6140,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6126,7 +6156,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6140,7 +6172,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6154,7 +6188,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6168,7 +6204,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6182,7 +6220,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6196,7 +6236,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6210,7 +6252,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6224,7 +6268,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6238,7 +6284,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6252,7 +6300,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6266,7 +6316,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6280,7 +6332,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6294,7 +6348,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6308,7 +6364,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6322,7 +6380,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6336,7 +6396,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6350,7 +6412,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6364,7 +6428,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6378,7 +6444,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6392,7 +6460,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6406,7 +6476,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6420,7 +6492,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6434,7 +6508,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6448,7 +6524,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6462,7 +6540,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6476,7 +6556,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6490,7 +6572,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6504,7 +6588,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6518,7 +6604,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6532,7 +6620,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6546,7 +6636,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6560,7 +6652,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6574,7 +6668,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6588,7 +6684,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6602,7 +6700,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6616,7 +6716,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6630,7 +6732,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6644,7 +6748,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6658,7 +6764,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6672,7 +6780,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6686,7 +6796,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6700,7 +6812,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6714,7 +6828,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6728,7 +6844,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6742,7 +6860,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6756,7 +6876,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6770,7 +6892,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6784,7 +6908,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6798,7 +6924,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6812,7 +6940,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6826,7 +6956,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6840,7 +6972,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6854,7 +6988,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6868,7 +7004,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6882,7 +7020,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6896,7 +7036,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6910,7 +7052,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6924,7 +7068,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6938,7 +7084,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6952,7 +7100,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6966,7 +7116,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6980,7 +7132,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -6994,7 +7148,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7008,7 +7164,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7022,7 +7180,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7036,7 +7196,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7050,7 +7212,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7064,7 +7228,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7078,7 +7244,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7092,7 +7260,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7106,7 +7276,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7120,7 +7292,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7134,7 +7308,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7148,7 +7324,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7162,7 +7340,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7176,7 +7356,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7190,7 +7372,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7204,7 +7388,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7218,7 +7404,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7232,7 +7420,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7246,7 +7436,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7260,7 +7452,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7274,7 +7468,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7288,7 +7484,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7302,7 +7500,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7316,7 +7516,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7330,7 +7532,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7344,7 +7548,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7358,7 +7564,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7372,7 +7580,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7386,7 +7596,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7400,7 +7612,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7414,7 +7628,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7428,7 +7644,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7442,7 +7660,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7456,7 +7676,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7470,7 +7692,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7484,7 +7708,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7498,7 +7724,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7512,7 +7740,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7526,7 +7756,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7540,7 +7772,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7554,7 +7788,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7568,7 +7804,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7582,7 +7820,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7596,7 +7836,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7610,7 +7852,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -7624,7 +7868,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     },
     "spec": [
@@ -13005,6 +13251,22 @@ export const bcdKeys = {
       "https://open-ui.org/components/customizableselect/"
     ]
   },
+  "api.HTMLInstallElement.HTMLInstallElement": {
+    "parent_feature": "customized-built-in-elements",
+    "parent_feature_name": "Customized built-in elements",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/custom-elements.html#customized-built-in-element"
+    ]
+  },
   "api.HTMLTemplateElement.shadowRootClonable": {
     "parent_feature": "declarative-shadow-dom",
     "parent_feature_name": "Declarative shadow DOM",
@@ -14764,6 +15026,24 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
     ]
   },
+  "css.at-rules.font-face.font-width": {
+    "parent_feature": "font-width",
+    "parent_feature_name": "font-width",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "154",
+        "chrome_android": "154",
+        "edge": "154",
+        "safari": "18.4",
+        "safari_ios": "18.4"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
+    ]
+  },
   "css.properties.font-width": {
     "parent_feature": "font-width",
     "parent_feature_name": "font-width",
@@ -15833,8 +16113,25 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "27",
         "safari_ios": "27"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/selectors-5/#headings"
+    ]
+  },
+  "css.selectors.headingfunction": {
+    "parent_feature": "heading-selectors",
+    "parent_feature_name": "Heading pseudo-classes",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "162",
+        "firefox_android": "162"
       }
     },
     "spec": [
@@ -16762,6 +17059,21 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-text-3/#hyphens-property"
     ]
   },
+  "css.types.ident": {
+    "parent_feature": "ident-function",
+    "parent_feature_name": "ident()",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-values-5/#ident"
+    ]
+  },
   "css.types.if": {
     "parent_feature": "if",
     "parent_feature_name": "if()",
@@ -16921,6 +17233,246 @@ export const bcdKeys = {
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/input.html#range-state-(type=range)"
+    ]
+  },
+  "api.HTMLInstallElement": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.HTMLInstallElement.installresult_event": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.HTMLInstallElement.invalidReason": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.HTMLInstallElement.isValid": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.HTMLInstallElement.manifest": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.HTMLInstallElement.manifestId": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.HTMLInstallElement.validationstatuschange_event": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.InstallResultEvent": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.InstallResultEvent.InstallResultEvent": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.InstallResultEvent.result": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "api.Permissions.permission_web-app-installation": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "html.elements.install": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "html.elements.install.manifest": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "html.elements.install.manifestId": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
+    ]
+  },
+  "http.headers.Permissions-Policy.web-app-installation": {
+    "parent_feature": "install",
+    "parent_feature_name": "<install>",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/install-element/"
     ]
   },
   "css.properties.interpolate-size": {
@@ -17268,6 +17820,24 @@ export const bcdKeys = {
       "https://www.iso.org/standard/85253.html"
     ]
   },
+  "css.properties.justify-items.context_block": {
+    "parent_feature": "justify-self-block",
+    "parent_feature_name": "justify-self in block layouts",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-align-3/#justify-block"
+    ]
+  },
   "css.properties.justify-self.context_block": {
     "parent_feature": "justify-self-block",
     "parent_feature_name": "justify-self in block layouts",
@@ -17284,6 +17854,134 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-align-3/#justify-block"
+    ]
+  },
+  "api.LanguageDetector": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.availability_static": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.create_static": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.destroy": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.detect": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.expectedInputLanguages": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.inputQuota": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
+    ]
+  },
+  "api.LanguageDetector.measureInputUsage": {
+    "parent_feature": "languagedetector",
+    "parent_feature_name": "Language detector",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#language-detector-api"
     ]
   },
   "css.types.color.light-dark": {
@@ -20148,6 +20846,7 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "preview",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -29422,76 +30121,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-text-decor-4/#text-decoration-inset-property"
     ]
   },
-  "css.properties.text-decoration-skip-spaces": {
-    "parent_feature": "text-decoration-skip-spaces",
-    "parent_feature_name": "text-decoration-skip-spaces",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "155"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-decor-4/#text-decoration-skip-spaces-property"
-    ]
-  },
-  "css.properties.text-decoration-skip-spaces.all": {
-    "parent_feature": "text-decoration-skip-spaces",
-    "parent_feature_name": "text-decoration-skip-spaces",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "155"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-decor-4/#text-decoration-skip-spaces-property"
-    ]
-  },
-  "css.properties.text-decoration-skip-spaces.end": {
-    "parent_feature": "text-decoration-skip-spaces",
-    "parent_feature_name": "text-decoration-skip-spaces",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "155"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-decor-4/#text-decoration-skip-spaces-property"
-    ]
-  },
-  "css.properties.text-decoration-skip-spaces.none": {
-    "parent_feature": "text-decoration-skip-spaces",
-    "parent_feature_name": "text-decoration-skip-spaces",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "155"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-decor-4/#text-decoration-skip-spaces-property"
-    ]
-  },
-  "css.properties.text-decoration-skip-spaces.start": {
-    "parent_feature": "text-decoration-skip-spaces",
-    "parent_feature_name": "text-decoration-skip-spaces",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "155"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-decor-4/#text-decoration-skip-spaces-property"
-    ]
-  },
   "javascript.statements.import.import_attributes.type_text": {
     "parent_feature": "text-modules",
     "parent_feature_name": "Text import attributes",
@@ -29802,6 +30431,166 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-transitions-2/"
+    ]
+  },
+  "api.Translator": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.availability_static": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.create_static": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.destroy": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.inputQuota": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.measureInputUsage": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.sourceLanguage": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.targetLanguage": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.translate": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
+    ]
+  },
+  "api.Translator.translateStreaming": {
+    "parent_feature": "translator",
+    "parent_feature_name": "Translator",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "138",
+        "chrome_android": "161",
+        "edge": "148"
+      }
+    },
+    "spec": [
+      "https://webmachinelearning.github.io/translation-api/#translator-api"
     ]
   },
   "api.URL.parse_static": {
@@ -32311,7 +33100,9 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview",
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160",
         "safari": "26.4",
         "safari_ios": "26.4"
       }

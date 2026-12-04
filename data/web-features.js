@@ -4064,7 +4064,7 @@ export const features = {
     "kind": "feature",
     "name": "Share targets",
     "spec": [
-      "https://w3c.github.io/web-share-target/#share_target-member"
+      "https://wicg.github.io/web-share-target/#share_target-member"
     ],
     "status": {
       "baseline": false,
@@ -5795,6 +5795,18 @@ export const features = {
       }
     }
   },
+  "bigint-math": {
+    "description_html": "Math methods in the <code>BigInt</code> namespace, such as <code>BigInt.abs()</code> or <code>BigInt.sqrt()</code>, do common mathematical functions on <code>BigInt</code> values. They're similar to the <code>Math</code> namespace methods but for <code>BigInt</code> values instead.",
+    "kind": "feature",
+    "name": "BigInt math methods",
+    "spec": [
+      "https://tc39.es/proposal-bigint-math/"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {}
+    }
+  },
   "bigint64array": {
     "description_html": "The <code>BigInt64Array</code> and <code>BigUint64Array</code> typed arrays represent 64-bit integers, signed and unsigned respectively.",
     "kind": "feature",
@@ -7377,7 +7389,8 @@ export const features = {
         "chrome": "130",
         "chrome_android": "130",
         "edge": "130",
-        "firefox": "preview"
+        "firefox": "161",
+        "firefox_android": "161"
       }
     }
   },
@@ -7445,7 +7458,7 @@ export const features = {
     "kind": "feature",
     "name": "Connection allowlists",
     "spec": [
-      "https://wicg.github.io/connection-allowlists/"
+      "https://w3c.github.io/connection-allowlists/"
     ],
     "status": {
       "baseline": false,
@@ -8048,7 +8061,9 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "preview"
+        "chrome": "160",
+        "chrome_android": "160",
+        "edge": "160"
       }
     }
   },
@@ -8982,7 +8997,7 @@ export const features = {
     "kind": "feature",
     "name": "Device memory",
     "spec": [
-      "https://www.w3.org/TR/device-memory/"
+      "https://wicg.github.io/device-memory/"
     ],
     "status": {
       "baseline": false,
@@ -12760,7 +12775,10 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {}
+      "support": {
+        "firefox": "162",
+        "firefox_android": "162"
+      }
     }
   },
   "headings": {
@@ -13349,6 +13367,21 @@ export const features = {
         "firefox_android": "97",
         "safari": "15.4",
         "safari_ios": "15.4"
+      }
+    }
+  },
+  "ident-function": {
+    "description_html": "The <code>ident()</code> CSS function makes a <code>&#x3C;custom-ident></code> from strings, numbers, or other identifiers. You can use it to create dynamic names for custom property references, view transitions, animations, and others.",
+    "kind": "feature",
+    "name": "ident()",
+    "spec": [
+      "https://drafts.csswg.org/css-values-5/#ident"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -14441,7 +14474,11 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {}
+      "support": {
+        "chrome": "158",
+        "chrome_android": "158",
+        "edge": "158"
+      }
     }
   },
   "interaction": {
@@ -15263,7 +15300,9 @@ export const features = {
       "support": {
         "chrome": "130",
         "chrome_android": "130",
-        "edge": "130"
+        "edge": "130",
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -15482,6 +15521,7 @@ export const features = {
       "baseline": false,
       "support": {
         "chrome": "138",
+        "chrome_android": "161",
         "edge": "148"
       }
     }
@@ -16148,7 +16188,7 @@ export const features = {
     "kind": "feature",
     "name": "Long task performance entries",
     "spec": [
-      "https://w3c.github.io/longtasks/"
+      "https://wicg.github.io/longtasks/"
     ],
     "status": {
       "baseline": false,
@@ -20049,6 +20089,7 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "preview",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -23927,10 +23968,7 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {
-        "safari": "≤13.1",
-        "safari_ios": "≤13.4"
-      }
+      "support": {}
     }
   },
   "svg-filters": {
@@ -24526,9 +24564,7 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {
-        "chrome": "155"
-      }
+      "support": {}
     }
   },
   "text-decoration-spelling-grammar": {
@@ -25408,6 +25444,7 @@ export const features = {
       "baseline": false,
       "support": {
         "chrome": "138",
+        "chrome_android": "161",
         "edge": "148"
       }
     }
