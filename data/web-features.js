@@ -6759,7 +6759,7 @@ export const features = {
     }
   },
   "clear-site-data": {
-    "description_html": "The <code>Clear-Site-Data</code> header deletes browsing data (such as cookies, storage, or cache) associated with the requesting website.",
+    "description_html": "The <code>Clear-Site-Data</code> HTTP response header deletes browsing data (such as cookies, storage, or cache) associated with the requesting website.",
     "kind": "feature",
     "name": "Clearing site data",
     "spec": [
@@ -8030,7 +8030,7 @@ export const features = {
     }
   },
   "cookies": {
-    "description_html": "The <code>Set-Cookie</code> HTTP header stores limited amounts of data that persist across request and response, creating shared state between the browser and server.",
+    "description_html": "The <code>Set-Cookie</code> HTTP response header stores limited amounts of data that persist across request and response, creating shared state between the browser and server.",
     "kind": "feature",
     "name": "Cookies",
     "spec": [
@@ -9503,7 +9503,7 @@ export const features = {
     }
   },
   "document-isolation-policy": {
-    "description_html": "The <code>Document-Isolation-Policy</code> HTTP header makes a document cross-origin isolated, giving it access to APIs such as <code>SharedArrayBuffer</code>, without requiring the document or those it embeds to send <code>Cross-Origin-Opener-Policy</code> or <code>Cross-Origin-Embedder-Policy</code> headers.",
+    "description_html": "The <code>Document-Isolation-Policy</code> HTTP response header makes a document cross-origin isolated, giving it access to APIs such as <code>SharedArrayBuffer</code>, without requiring the document or those it embeds to send <code>Cross-Origin-Opener-Policy</code> or <code>Cross-Origin-Embedder-Policy</code> headers.",
     "kind": "feature",
     "name": "Document-Isolation-Policy",
     "spec": [
@@ -10488,7 +10488,7 @@ export const features = {
     }
   },
   "feature-policy": {
-    "description_html": "The <code>Feature-Policy</code> response header sets whether a policy-controlled feature, such as an API, may be used in a document. Not to be confused with permissions policy.",
+    "description_html": "The <code>Feature-Policy</code> HTTP response header sets whether a policy-controlled feature, such as an API, may be used in a document. Not to be confused with permissions policy.",
     "discouraged": {
       "according_to": [
         "https://github.com/w3c/webappsec-permissions-policy/pull/379"
@@ -10606,7 +10606,7 @@ export const features = {
     }
   },
   "fetch-metadata": {
-    "description_html": "The <code>Sec-Fetch-Dest</code>, <code>Sec-Fetch-Mode</code>, <code>Sec-Fetch-Site</code>, and <code>Sec-Fetch-User</code> HTTP headers provide extra information about the way a request was made, to help servers reject certain kinds of malicious requests.",
+    "description_html": "The <code>Sec-Fetch-Dest</code>, <code>Sec-Fetch-Mode</code>, <code>Sec-Fetch-Site</code>, and <code>Sec-Fetch-User</code> HTTP request headers provide extra information about the way a request was made, to help servers reject certain kinds of malicious requests.",
     "kind": "feature",
     "name": "Fetch metadata request headers",
     "spec": [
@@ -12450,7 +12450,7 @@ export const features = {
     }
   },
   "gpc": {
-    "description_html": "The <code>Sec-GPC</code> request header indicates that the user does not consent to a website or service selling or sharing their personal information with third parties.",
+    "description_html": "The <code>Sec-GPC</code> HTTP request header indicates that the user does not consent to a website or service selling or sharing their personal information with third parties.",
     "kind": "feature",
     "name": "Global privacy control",
     "spec": [
@@ -13137,7 +13137,7 @@ export const features = {
     }
   },
   "http-authentication": {
-    "description_html": "The <code>Authorization</code> and <code>WWW-Authenticate</code> headers authenticate a user with a server.",
+    "description_html": "The <code>Authorization</code> and <code>WWW-Authenticate</code> HTTP request headers authenticate a user with a server.",
     "kind": "feature",
     "name": "HTTP authentication",
     "spec": [
@@ -13442,7 +13442,7 @@ export const features = {
     }
   },
   "iframe-credentialless": {
-    "description_html": "The <code>credentialless</code> attribute for the <code>&#x3C;iframe></code> HTML element loads third-party content in an ephemeral context and does not send any credentials such as cookies. When using cross-origin isolation, this allows you to embed content that does not send <code>Cross-Origin-Embedder-Policy</code> headers.",
+    "description_html": "The <code>credentialless</code> attribute for the <code>&#x3C;iframe></code> HTML element loads third-party content in an ephemeral context and does not send any credentials such as cookies. When using cross-origin isolation, this allows you to embed content that does not send <code>Cross-Origin-Embedder-Policy</code> HTTP response headers.",
     "kind": "feature",
     "name": "Credentialless iframes",
     "spec": [
@@ -16861,7 +16861,7 @@ export const features = {
     }
   },
   "meta-refresh": {
-    "description_html": "The <code>&#x3C;meta http-equiv=\"refresh\"></code> HTML element and the equivalent <code>Refresh</code> HTTP header trigger a page reload or redirect. They apply only when the page is fully loaded, after other HTTP redirects or scripted redirects that might execute before the page is fully loaded.",
+    "description_html": "The <code>&#x3C;meta http-equiv=\"refresh\"></code> HTML element and the equivalent <code>Refresh</code> HTTP response header trigger a page reload or redirect. They apply only when the page is fully loaded, after other HTTP redirects or scripted redirects that might execute before the page is fully loaded.",
     "kind": "feature",
     "name": "Meta refresh",
     "spec": [
@@ -19064,7 +19064,7 @@ export const features = {
     }
   },
   "permissions-policy": {
-    "description_html": "The <code>Permissions-Policy</code> response header and the <code>allow</code> attribute for <code>&#x3C;iframe></code> elements sets whether a policy-controlled feature, such as an API, may be used in a document.",
+    "description_html": "The <code>Permissions-Policy</code> HTTP response header and the <code>allow</code> attribute for <code>&#x3C;iframe></code> elements sets whether a policy-controlled feature, such as an API, may be used in a document.",
     "kind": "feature",
     "name": "Permissions policy",
     "spec": [
@@ -20259,7 +20259,7 @@ export const features = {
     }
   },
   "referrer-policy": {
-    "description_html": "The <code>Referrer-Policy</code> HTTP header and <code>referrerpolicy</code> HTML attributes control whether requests have the <code>Referer</code> header and what information the header contains.",
+    "description_html": "The <code>Referrer-Policy</code> HTTP response header and <code>referrerpolicy</code> HTML attributes control whether requests have the <code>Referer</code> header and what information the header contains.",
     "kind": "feature",
     "name": "Referrer policy",
     "spec": [
@@ -20556,7 +20556,7 @@ export const features = {
     }
   },
   "reporting": {
-    "description_html": "The <code>Reporting-Endpoints</code> HTTP header and <code>ReportingObserver()</code> API send selected reports, such as Content Security Policy (CSP) violation reports or crash reports, to a nominated URL or callback function.",
+    "description_html": "The <code>Reporting-Endpoints</code> HTTP response header and <code>ReportingObserver()</code> API send selected reports, such as Content Security Policy (CSP) violation reports or crash reports, to a nominated URL or callback function.",
     "kind": "feature",
     "name": "Reporting API",
     "spec": [
@@ -20577,7 +20577,7 @@ export const features = {
     }
   },
   "reporting-coep-violations": {
-    "description_html": "COEP violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header or the <code>ReportingObserver</code> API when a page violates its <code>Cross-Origin-Embedder-Policy</code> policy.",
+    "description_html": "COEP violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header or the <code>ReportingObserver</code> API when a page violates its <code>Cross-Origin-Embedder-Policy</code> policy.",
     "kind": "feature",
     "name": "COEP violation reports",
     "spec": [
@@ -20595,7 +20595,7 @@ export const features = {
     }
   },
   "reporting-crashes": {
-    "description_html": "Crash reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header when a user is unable to continue using the page because the browser or tab crashed.",
+    "description_html": "Crash reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header when a user is unable to continue using the page because the browser or tab crashed.",
     "kind": "feature",
     "name": "Crash reporting",
     "spec": [
@@ -20629,7 +20629,7 @@ export const features = {
     }
   },
   "reporting-csp-violations": {
-    "description_html": "CSP violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header or the <code>ReportingObserver</code> API when a page violates its content security policy.",
+    "description_html": "CSP violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header or the <code>ReportingObserver</code> API when a page violates its content security policy.",
     "kind": "feature",
     "name": "CSP violation reports",
     "spec": [
@@ -20650,7 +20650,7 @@ export const features = {
     }
   },
   "reporting-deprecation": {
-    "description_html": "Deprecation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header or the <code>ReportingObserver</code> API when a page uses a deprecated API or other browser feature.",
+    "description_html": "Deprecation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header or the <code>ReportingObserver</code> API when a page uses a deprecated API or other browser feature.",
     "kind": "feature",
     "name": "Deprecation reports",
     "spec": [
@@ -20666,7 +20666,7 @@ export const features = {
     }
   },
   "reporting-integrity-violations": {
-    "description_html": "Subresource integrity violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header or the <code>ReportingObserver</code> API when a resource request violates an integrity check.",
+    "description_html": "Subresource integrity violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header or the <code>ReportingObserver</code> API when a resource request violates an integrity check.",
     "kind": "feature",
     "name": "Integrity violation reports",
     "spec": [
@@ -20678,7 +20678,7 @@ export const features = {
     }
   },
   "reporting-interventions": {
-    "description_html": "Intervention reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header when the browser has not honored an application's request, contrary to specified behavior, such as for security or privacy reasons.",
+    "description_html": "Intervention reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header when the browser has not honored an application's request, contrary to specified behavior, such as for security or privacy reasons.",
     "discouraged": {
       "according_to": [
         "https://github.com/WICG/interventions/blob/2dc14cf385982835a5dee488e2b5295a9d441bea/README.md"
@@ -20701,7 +20701,7 @@ export const features = {
     }
   },
   "reporting-permissions-policy-violations": {
-    "description_html": "Permissions policy violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header or the <code>ReportingObserver</code> API when a page violates a policy. You can also use the <code>Permissions-Policy-Report-Only</code> header to receive reports of what might break under a given policy.",
+    "description_html": "Permissions policy violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header or the <code>ReportingObserver</code> API when a page violates a policy. You can also use the <code>Permissions-Policy-Report-Only</code> header to receive reports of what might break under a given policy.",
     "kind": "feature",
     "name": "Permissions policy violation reporting",
     "spec": [
@@ -28581,7 +28581,7 @@ export const features = {
     }
   },
   "x-frame-options": {
-    "description_html": "The <code>X-Frame-Options</code> HTTP header limits where a document may be embedded in an iframe. The <code>X-Frame-Options: SAMEORIGIN</code> header disallows embedding in another origin. The <code>X-Frame-Options: DENY</code> header disallows embedding in any context, regardless of origin.",
+    "description_html": "The <code>X-Frame-Options</code> HTTP response header limits where a document may be embedded in an iframe. The <code>X-Frame-Options: SAMEORIGIN</code> header disallows embedding in another origin. The <code>X-Frame-Options: DENY</code> header disallows embedding in any context, regardless of origin.",
     "kind": "feature",
     "name": "X-Frame-Options",
     "spec": [
