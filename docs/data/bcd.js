@@ -20872,6 +20872,99 @@ export const bcdKeys = {
       "https://streams.spec.whatwg.org/#rs-from"
     ]
   },
+  "api.SVGFEImageElement.referrerPolicy": {
+    "parent_feature": "referrer-policy",
+    "parent_feature_name": "Referrer policy",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "161",
+        "firefox_android": "161"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webappsec-referrer-policy/"
+    ]
+  },
+  "api.SVGImageElement.referrerPolicy": {
+    "parent_feature": "referrer-policy",
+    "parent_feature_name": "Referrer policy",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "161",
+        "firefox_android": "161"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webappsec-referrer-policy/"
+    ]
+  },
+  "api.SVGScriptElement.referrerPolicy": {
+    "parent_feature": "referrer-policy",
+    "parent_feature_name": "Referrer policy",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "161",
+        "firefox_android": "161"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webappsec-referrer-policy/"
+    ]
+  },
+  "svg.elements.feImage.referrerpolicy": {
+    "parent_feature": "referrer-policy",
+    "parent_feature_name": "Referrer policy",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "161",
+        "firefox_android": "161"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webappsec-referrer-policy/"
+    ]
+  },
+  "svg.elements.image.referrerpolicy": {
+    "parent_feature": "referrer-policy",
+    "parent_feature_name": "Referrer policy",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "113",
+        "chrome_android": "113",
+        "edge": "113",
+        "firefox": "161",
+        "firefox_android": "161"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webappsec-referrer-policy/"
+    ]
+  },
+  "svg.elements.script.referrerpolicy": {
+    "parent_feature": "referrer-policy",
+    "parent_feature_name": "Referrer policy",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "161",
+        "firefox_android": "161"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webappsec-referrer-policy/"
+    ]
+  },
   "javascript.regular_expressions.named_capturing_group.duplicate_named_capturing_groups": {
     "parent_feature": "regexp",
     "parent_feature_name": "Regular expressions",
@@ -21757,6 +21850,24 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-values-4/#round-func"
+    ]
+  },
+  "api.Sanitizer.setJavascriptURLs": {
+    "parent_feature": "sanitizer",
+    "parent_feature_name": "Sanitizer API",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "159",
+        "chrome_android": "159",
+        "edge": "159",
+        "firefox": "158",
+        "firefox_android": "158"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#html-sanitization"
     ]
   },
   "api.CustomElementRegistry.CustomElementRegistry": {
@@ -30976,6 +31087,111 @@ export const bcdKeys = {
     },
     "spec": [
       "https://webassembly.github.io/extended-const/core/bikeshed/"
+    ]
+  },
+  "webassembly.api.SuspendError": {
+    "parent_feature": "wasm-jspi",
+    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-09-14",
+      "support": {
+        "chrome": "137",
+        "chrome_android": "137",
+        "edge": "137",
+        "firefox": "153",
+        "firefox_android": "153",
+        "safari": "27",
+        "safari_ios": "27"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/js-promise-integration/js-api/"
+    ]
+  },
+  "webassembly.api.SuspendError.SuspendError": {
+    "parent_feature": "wasm-jspi",
+    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-09-14",
+      "support": {
+        "chrome": "137",
+        "chrome_android": "137",
+        "edge": "137",
+        "firefox": "153",
+        "firefox_android": "153",
+        "safari": "27",
+        "safari_ios": "27"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/js-promise-integration/js-api/"
+    ]
+  },
+  "webassembly.api.Suspending": {
+    "parent_feature": "wasm-jspi",
+    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-09-14",
+      "support": {
+        "chrome": "137",
+        "chrome_android": "137",
+        "edge": "137",
+        "firefox": "153",
+        "firefox_android": "153",
+        "safari": "27",
+        "safari_ios": "27"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/js-promise-integration/js-api/"
+    ]
+  },
+  "webassembly.api.Suspending.Suspending": {
+    "parent_feature": "wasm-jspi",
+    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-09-14",
+      "support": {
+        "chrome": "137",
+        "chrome_android": "137",
+        "edge": "137",
+        "firefox": "153",
+        "firefox_android": "153",
+        "safari": "27",
+        "safari_ios": "27"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/js-promise-integration/js-api/"
+    ]
+  },
+  "webassembly.api.promising_static": {
+    "parent_feature": "wasm-jspi",
+    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-09-14",
+      "support": {
+        "chrome": "137",
+        "chrome_android": "137",
+        "edge": "137",
+        "firefox": "153",
+        "firefox_android": "153",
+        "safari": "27",
+        "safari_ios": "27"
+      }
+    },
+    "spec": [
+      "https://webassembly.github.io/js-promise-integration/js-api/"
     ]
   },
   "webassembly.jspi": {

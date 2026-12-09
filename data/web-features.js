@@ -8383,9 +8383,9 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "149",
-        "chrome_android": "149",
-        "edge": "149"
+        "chrome": "152",
+        "chrome_android": "152",
+        "edge": "152"
       }
     }
   },
@@ -21348,11 +21348,11 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "146",
-        "chrome_android": "146",
-        "edge": "146",
-        "firefox": "148",
-        "firefox_android": "148"
+        "chrome": "159",
+        "chrome_android": "159",
+        "edge": "159",
+        "firefox": "158",
+        "firefox_android": "158"
       }
     }
   },
@@ -25990,7 +25990,11 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {}
+      "support": {
+        "chrome": "151",
+        "chrome_android": "151",
+        "edge": "151"
+      }
     }
   },
   "var": {
@@ -26499,7 +26503,7 @@ export const features = {
     }
   },
   "wasm-jspi": {
-    "description_html": "The JavaScript promise integration (JSPI) suspends a WebAssembly module when it calls a JavaScript method that returns a promise. The module resumes when the promise is resolved. You can use this to call asynchronous Web APIs from synchronous WebAssembly.",
+    "description_html": "The JavaScript promise integration (JSPI) suspends a WebAssembly module when it calls a JavaScript method that returns a promise. The module resumes when the promise is resolved. You can use this to call asynchronous web APIs from synchronous WebAssembly.",
     "kind": "feature",
     "name": "JavaScript promise integration (WebAssembly)",
     "spec": [
