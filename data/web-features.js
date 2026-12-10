@@ -25061,6 +25061,28 @@ export const features = {
       }
     }
   },
+  "textpath": {
+    "description_html": "The <code>&#x3C;textPath></code> SVG element places text along the shape of a <code>&#x3C;path></code> element.",
+    "kind": "feature",
+    "name": "<textPath>",
+    "spec": [
+      "https://w3c.github.io/svgwg/svg2-draft/text.html#TextPathElement"
+    ],
+    "status": {
+      "baseline": "high",
+      "baseline_high_date": "2022-07-15",
+      "baseline_low_date": "2020-01-15",
+      "support": {
+        "chrome": "50",
+        "chrome_android": "50",
+        "edge": "79",
+        "firefox": "20",
+        "firefox_android": "20",
+        "safari": "12.1",
+        "safari_ios": "12.2"
+      }
+    }
+  },
   "time": {
     "description_html": "The <code>&#x3C;time></code> HTML element represents a time, such as a calendar date, clock time, or duration. It may include the <code>datetime</code> attribute to translate dates into machine-readable format.",
     "kind": "feature",
