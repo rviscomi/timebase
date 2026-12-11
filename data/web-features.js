@@ -640,8 +640,12 @@ export const browsers = {
         "version": "160"
       },
       {
-        "date": "null",
+        "date": "2027-01-19",
         "version": "161"
+      },
+      {
+        "date": "null",
+        "version": "162"
       },
       {
         "date": "null",
@@ -1197,8 +1201,12 @@ export const browsers = {
         "version": "160"
       },
       {
-        "date": "null",
+        "date": "2027-01-19",
         "version": "161"
+      },
+      {
+        "date": "null",
+        "version": "162"
       }
     ]
   },
@@ -2235,6 +2243,10 @@ export const browsers = {
         "version": "164"
       },
       {
+        "date": "2027-02-09",
+        "version": "165"
+      },
+      {
         "date": "null",
         "version": "preview"
       }
@@ -2834,6 +2846,10 @@ export const browsers = {
       {
         "date": "2027-01-26",
         "version": "164"
+      },
+      {
+        "date": "2027-02-09",
+        "version": "165"
       }
     ]
   },
@@ -13380,6 +13396,8 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "163",
+        "firefox_android": "163",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -13762,11 +13780,14 @@ export const features = {
       "https://html.spec.whatwg.org/multipage/webappapis.html#import-maps"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-08",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
         "edge": "133",
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "18.4",
         "safari_ios": "18.4"
       }
@@ -15521,7 +15542,7 @@ export const features = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     }
@@ -24392,11 +24413,14 @@ export const features = {
       "https://drafts.csswg.org/css-inline-3/#leading-trim"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-08-18",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
         "edge": "133",
+        "firefox": "154",
+        "firefox_android": "154",
         "safari": "18.2",
         "safari_ios": "18.2"
       }
@@ -27739,6 +27763,22 @@ export const features = {
         "firefox_android": "24",
         "safari": "11",
         "safari_ios": "11"
+      }
+    }
+  },
+  "webrtc-diagnostic-logging": {
+    "description_html": "The <code>startDiagnosticLogging()</code>, <code>stopDiagnosticLogging()</code>, and <code>cancelDiagnosticLogging()</code> static methods of the <code>RTCPeerConnection</code> API control the collection of internal WebRTC diagnostic data. The data can be used for local debugging or, with user permission, shared with the browser vendor.",
+    "kind": "feature",
+    "name": "WebRTC diagnostic logging",
+    "spec": [
+      "https://w3c.github.io/webrtc-extensions/#diagnostic-logging"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "156",
+        "chrome_android": "156",
+        "edge": "156"
       }
     }
   },

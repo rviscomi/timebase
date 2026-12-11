@@ -640,8 +640,12 @@ export const browsers = {
         "version": "160"
       },
       {
-        "date": "null",
+        "date": "2027-01-19",
         "version": "161"
+      },
+      {
+        "date": "null",
+        "version": "162"
       },
       {
         "date": "null",
@@ -1197,8 +1201,12 @@ export const browsers = {
         "version": "160"
       },
       {
-        "date": "null",
+        "date": "2027-01-19",
         "version": "161"
+      },
+      {
+        "date": "null",
+        "version": "162"
       }
     ]
   },
@@ -2235,6 +2243,10 @@ export const browsers = {
         "version": "164"
       },
       {
+        "date": "2027-02-09",
+        "version": "165"
+      },
+      {
         "date": "null",
         "version": "preview"
       }
@@ -2834,6 +2846,10 @@ export const browsers = {
       {
         "date": "2027-01-26",
         "version": "164"
+      },
+      {
+        "date": "2027-02-09",
+        "version": "165"
       }
     ]
   },
@@ -17066,6 +17082,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "163",
+        "firefox_android": "163",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -17119,6 +17137,27 @@ export const bcdKeys = {
     },
     "spec": [
       "https://tc39.es/proposal-defer-import-eval/"
+    ]
+  },
+  "html.elements.script.type.importmap.multiple_import_maps": {
+    "parent_feature": "import-maps-multiple",
+    "parent_feature_name": "Multiple import maps",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-08",
+      "support": {
+        "chrome": "133",
+        "chrome_android": "133",
+        "edge": "133",
+        "firefox": "162",
+        "firefox_android": "162",
+        "safari": "18.4",
+        "safari_ios": "18.4"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/webappapis.html#import-maps"
     ]
   },
   "api.IDBFactory.databases": {
@@ -17526,6 +17565,24 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-values-5/#interpolate-size"
     ]
   },
+  "api.IntersectionObserver.delay": {
+    "parent_feature": "intersection-observer",
+    "parent_feature_name": "Intersection observer",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "74",
+        "chrome_android": "74",
+        "edge": "79",
+        "firefox": "163",
+        "firefox_android": "163"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/IntersectionObserver/"
+    ]
+  },
   "javascript.builtins.Intl.Segmenter": {
     "parent_feature": "intl-segmenter",
     "parent_feature_name": "Intl.Segmenter",
@@ -17864,7 +17921,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17880,7 +17937,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17896,7 +17953,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17912,7 +17969,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17928,7 +17985,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17944,7 +18001,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17960,7 +18017,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -17976,7 +18033,7 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "chrome": "138",
-        "chrome_android": "161",
+        "chrome_android": "157",
         "edge": "148"
       }
     },
@@ -33173,6 +33230,54 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-pc/"
     ]
   },
+  "api.RTCPeerConnection.cancelDiagnosticLogging_static": {
+    "parent_feature": "webrtc-diagnostic-logging",
+    "parent_feature_name": "WebRTC diagnostic logging",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "156",
+        "chrome_android": "156",
+        "edge": "156"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webrtc-extensions/#diagnostic-logging"
+    ]
+  },
+  "api.RTCPeerConnection.startDiagnosticLogging_static": {
+    "parent_feature": "webrtc-diagnostic-logging",
+    "parent_feature_name": "WebRTC diagnostic logging",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "156",
+        "chrome_android": "156",
+        "edge": "156"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webrtc-extensions/#diagnostic-logging"
+    ]
+  },
+  "api.RTCPeerConnection.stopDiagnosticLogging_static": {
+    "parent_feature": "webrtc-diagnostic-logging",
+    "parent_feature_name": "WebRTC diagnostic logging",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "156",
+        "chrome_android": "156",
+        "edge": "156"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/webrtc-extensions/#diagnostic-logging"
+    ]
+  },
   "api.RTCStatsReport.type_media-source.audioLevel": {
     "parent_feature": "webrtc-stats",
     "parent_feature_name": "WebRTC statistics",
@@ -33314,11 +33419,14 @@ export const bcdKeys = {
     "parent_feature_name": "WebTransport",
     "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2027-01-07",
       "support": {
         "chrome": "160",
         "chrome_android": "160",
         "edge": "160",
+        "firefox": "158",
+        "firefox_android": "158",
         "safari": "26.4",
         "safari_ios": "26.4"
       }
