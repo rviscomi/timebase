@@ -5336,6 +5336,38 @@ export const bcdKeys = {
       "https://github.com/WICG/html-in-canvas/blob/main/README.md"
     ]
   },
+  "mathml.global_attributes.drawable": {
+    "parent_feature": "canvas-html",
+    "parent_feature_name": "HTML-in-canvas",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "157",
+        "chrome_android": "157",
+        "edge": "157"
+      }
+    },
+    "spec": [
+      "https://github.com/WICG/html-in-canvas/blob/main/README.md"
+    ]
+  },
+  "svg.global_attributes.drawable": {
+    "parent_feature": "canvas-html",
+    "parent_feature_name": "HTML-in-canvas",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "157",
+        "chrome_android": "157",
+        "edge": "157"
+      }
+    },
+    "spec": [
+      "https://github.com/WICG/html-in-canvas/blob/main/README.md"
+    ]
+  },
   "css.selectors.attribute.case_sensitive_modifier": {
     "parent_feature": "case-sensitive-attributes",
     "parent_feature_name": "Case-sensitive attribute selector",
@@ -18336,6 +18368,216 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/mathml-core/"
+    ]
+  },
+  "api.MathMLAnchorElement": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.hash": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.host": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.hostname": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.href": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.hreflang": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.origin": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.password": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.pathname": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.port": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.protocol": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.search": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.target": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.type": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MathMLAnchorElement.username": {
+    "parent_feature": "mathml-a",
+    "parent_feature_name": "<a> (MathML)",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
     ]
   },
   "css.selectors.buffering": {

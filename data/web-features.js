@@ -3744,11 +3744,14 @@ export const features = {
       "https://drafts.csswg.org/css-inline-3/#alignment-baseline-property"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-07-21",
       "support": {
         "chrome": "1",
         "chrome_android": "18",
         "edge": "79",
+        "firefox": "153",
+        "firefox_android": "153",
         "safari": "5.1",
         "safari_ios": "5"
       }
@@ -16546,6 +16549,20 @@ export const features = {
       }
     }
   },
+  "mathml-a": {
+    "description_html": "The <code>&#x3C;a></code> MathML element creates a hyperlink like the <code>&#x3C;a></code> HTML element. As a MathML element, it groups sub-expressions equivalently to the <code>&#x3C;mrow></code> element.",
+    "kind": "feature",
+    "name": "<a> (MathML)",
+    "spec": [
+      "https://w3c.github.io/mathml-core/#the-a-element"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview"
+      }
+    }
+  },
   "mathml-full": {
     "description_html": "MathML specifies several elements and attributes that are not included in MathML Core. Math applications outside of browsers may implement these features, but they are discouraged for web use.",
     "discouraged": {
@@ -18202,7 +18219,11 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {}
+      "support": {
+        "chrome": "152",
+        "chrome_android": "152",
+        "edge": "152"
+      }
     }
   },
   "open-closed": {
@@ -19094,9 +19115,9 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "chrome": "108",
-        "chrome_android": "108",
-        "edge": "108"
+        "chrome": "85",
+        "chrome_android": "85",
+        "edge": "85"
       }
     }
   },
@@ -25732,6 +25753,24 @@ export const features = {
         "firefox_android": "40",
         "safari": "9",
         "safari_ios": "9"
+      }
+    }
+  },
+  "unload": {
+    "description_html": "The <code>unload</code> event may be fired when a document or one of its descendants is being unloaded, after it is no longer visible to the user.",
+    "kind": "feature",
+    "name": "unload",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/document-lifecycle.html#unloading-documents"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "edge": "12",
+        "firefox": "1",
+        "firefox_android": "4",
+        "safari": "3",
+        "safari_ios": "1"
       }
     }
   },
