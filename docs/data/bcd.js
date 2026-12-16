@@ -4175,6 +4175,23 @@ export const bcdKeys = {
       "https://streams.spec.whatwg.org/#rs-asynciterator"
     ]
   },
+  "css.types.attr.attr-name_accepts_namespaces": {
+    "parent_feature": "attr",
+    "parent_feature_name": "attr()",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "155",
+        "firefox_android": "155",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-values-5/#attr-notation"
+    ]
+  },
   "css.types.attr.type_function": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
