@@ -1568,6 +1568,10 @@ export const browsers = {
       {
         "date": "2027-01-21",
         "version": "161"
+      },
+      {
+        "date": "2027-02-04",
+        "version": "162"
       }
     ]
   },
@@ -3109,8 +3113,12 @@ export const browsers = {
         "version": "27.2"
       },
       {
-        "date": "null",
+        "date": "2026-12-14",
         "version": "27.3"
+      },
+      {
+        "date": "null",
+        "version": "27.4"
       },
       {
         "date": "null",
@@ -3362,8 +3370,12 @@ export const browsers = {
         "version": "27.2"
       },
       {
-        "date": "null",
+        "date": "2026-12-14",
         "version": "27.3"
+      },
+      {
+        "date": "null",
+        "version": "27.4"
       }
     ]
   }
@@ -3946,9 +3958,10 @@ export const bcdKeys = {
   "api.Clipboard.read": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -3967,7 +3980,7 @@ export const bcdKeys = {
   "api.Clipboard.readText": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
       "baseline": "high",
       "baseline_high_date": "2026-10-16",
@@ -3989,9 +4002,10 @@ export const bcdKeys = {
   "api.Clipboard.type_image-png": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4010,9 +4024,10 @@ export const bcdKeys = {
   "api.Clipboard.type_text-html": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "86",
@@ -4031,9 +4046,10 @@ export const bcdKeys = {
   "api.Clipboard.type_text-plain": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4052,9 +4068,10 @@ export const bcdKeys = {
   "api.Clipboard.write": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4073,9 +4090,10 @@ export const bcdKeys = {
   "api.ClipboardItem": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4094,9 +4112,10 @@ export const bcdKeys = {
   "api.ClipboardItem.getType": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4115,9 +4134,10 @@ export const bcdKeys = {
   "api.ClipboardItem.types": {
     "parent_feature": "async-clipboard",
     "parent_feature_name": "Async clipboard",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4178,7 +4198,7 @@ export const bcdKeys = {
   "css.types.attr.attr-name_accepts_namespaces": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": false,
       "support": {
@@ -4195,9 +4215,10 @@ export const bcdKeys = {
   "css.types.attr.type_function": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4215,9 +4236,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.angle": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4235,9 +4257,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.color": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4255,9 +4278,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.custom-ident": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4275,9 +4299,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.ident": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4295,9 +4320,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.image": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4315,9 +4341,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.integer": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4335,9 +4362,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.length": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4355,9 +4383,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.length-percentage": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4375,9 +4404,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.number": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4395,9 +4425,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.percentage": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4415,9 +4446,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.resolution": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4435,9 +4467,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.string": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4455,9 +4488,10 @@ export const bcdKeys = {
   "css.types.attr.type_function.time": {
     "parent_feature": "attr",
     "parent_feature_name": "attr()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -4647,7 +4681,8 @@ export const bcdKeys = {
     "parent_feature_name": "<base>",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "58",
@@ -5572,9 +5607,10 @@ export const bcdKeys = {
   "api.CloseWatcher": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -5592,9 +5628,10 @@ export const bcdKeys = {
   "api.CloseWatcher.CloseWatcher": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -5612,9 +5649,10 @@ export const bcdKeys = {
   "api.CloseWatcher.cancel_event": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -5632,9 +5670,10 @@ export const bcdKeys = {
   "api.CloseWatcher.close": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -5652,9 +5691,10 @@ export const bcdKeys = {
   "api.CloseWatcher.close_event": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -5672,9 +5712,10 @@ export const bcdKeys = {
   "api.CloseWatcher.destroy": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -5692,9 +5733,10 @@ export const bcdKeys = {
   "api.CloseWatcher.requestClose": {
     "parent_feature": "closewatcher",
     "parent_feature_name": "CloseWatcher",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -10214,7 +10256,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10232,7 +10275,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10250,7 +10294,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10268,7 +10313,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10286,7 +10332,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10304,7 +10351,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10322,7 +10370,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10340,7 +10389,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -10358,7 +10408,8 @@ export const bcdKeys = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -13524,9 +13575,10 @@ export const bcdKeys = {
   "api.HTMLDialogElement.closedBy": {
     "parent_feature": "dialog-closedby",
     "parent_feature_name": "<dialog closedby>",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13544,9 +13596,10 @@ export const bcdKeys = {
   "html.elements.dialog.closedby": {
     "parent_feature": "dialog-closedby",
     "parent_feature_name": "<dialog closedby>",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13564,9 +13617,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13584,9 +13638,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.@@asyncDispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13604,9 +13659,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.AsyncDisposableStack": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13624,9 +13680,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.adopt": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13644,9 +13701,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.defer": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13664,9 +13722,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.disposeAsync": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13684,9 +13743,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.disposed": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13704,9 +13764,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.move": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13724,9 +13785,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncDisposableStack.use": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13744,9 +13806,10 @@ export const bcdKeys = {
   "javascript.builtins.AsyncIterator.@@asyncDispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13764,9 +13827,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13784,9 +13848,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.@@dispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13804,9 +13869,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.DisposableStack": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13824,9 +13890,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.adopt": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13844,9 +13911,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.defer": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13864,9 +13932,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.dispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13884,9 +13953,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.disposed": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13904,9 +13974,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.move": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13924,9 +13995,10 @@ export const bcdKeys = {
   "javascript.builtins.DisposableStack.use": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13944,9 +14016,10 @@ export const bcdKeys = {
   "javascript.builtins.Iterator.@@dispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13964,9 +14037,10 @@ export const bcdKeys = {
   "javascript.builtins.SuppressedError": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -13984,9 +14058,10 @@ export const bcdKeys = {
   "javascript.builtins.SuppressedError.SuppressedError": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -14004,9 +14079,10 @@ export const bcdKeys = {
   "javascript.builtins.SuppressedError.error": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -14024,9 +14100,10 @@ export const bcdKeys = {
   "javascript.builtins.SuppressedError.suppressed": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -14044,9 +14121,10 @@ export const bcdKeys = {
   "javascript.builtins.Symbol.asyncDispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "127",
         "chrome_android": "127",
@@ -14064,9 +14142,10 @@ export const bcdKeys = {
   "javascript.builtins.Symbol.dispose": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "125",
         "chrome_android": "125",
@@ -14084,9 +14163,10 @@ export const bcdKeys = {
   "javascript.statements.await_using": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -14104,9 +14184,10 @@ export const bcdKeys = {
   "javascript.statements.using": {
     "parent_feature": "explicit-resource-management",
     "parent_feature_name": "Explicit resource management",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -14165,12 +14246,14 @@ export const bcdKeys = {
     "parent_feature_name": "Fetch",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "131",
         "chrome_android": "131",
         "edge": "131",
-        "firefox": "preview",
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -14182,14 +14265,16 @@ export const bcdKeys = {
   "api.Request.Request.options_parameter.body.accepts_readablestream": {
     "parent_feature": "fetch-request-streams",
     "parent_feature_name": "Fetch upload streams",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "105",
         "chrome_android": "105",
         "edge": "105",
-        "firefox": "preview",
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -14201,14 +14286,16 @@ export const bcdKeys = {
   "api.Request.body": {
     "parent_feature": "fetch-request-streams",
     "parent_feature_name": "Fetch upload streams",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-08",
       "support": {
         "chrome": "105",
         "chrome_android": "105",
         "edge": "105",
-        "firefox": "preview",
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "11.1",
         "safari_ios": "11.3"
       }
@@ -14220,20 +14307,73 @@ export const bcdKeys = {
   "api.fetch.options_parameter.body.accepts_readablestream": {
     "parent_feature": "fetch-request-streams",
     "parent_feature_name": "Fetch upload streams",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "105",
         "chrome_android": "105",
         "edge": "105",
-        "firefox": "preview",
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
     },
     "spec": [
       "https://fetch.spec.whatwg.org/#concept-body-stream"
+    ]
+  },
+  "api.FetchLaterResult": {
+    "parent_feature": "fetchlater",
+    "parent_feature_name": "fetchLater",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "135",
+        "chrome_android": "135",
+        "edge": "135",
+        "safari": "preview"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#dom-window-fetchlater"
+    ]
+  },
+  "api.FetchLaterResult.activated": {
+    "parent_feature": "fetchlater",
+    "parent_feature_name": "fetchLater",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "135",
+        "chrome_android": "135",
+        "edge": "135",
+        "safari": "preview"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#dom-window-fetchlater"
+    ]
+  },
+  "api.Window.fetchLater": {
+    "parent_feature": "fetchlater",
+    "parent_feature_name": "fetchLater",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "135",
+        "chrome_android": "135",
+        "edge": "135",
+        "safari": "preview"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#dom-window-fetchlater"
     ]
   },
   "css.selectors.field-content": {
@@ -14243,7 +14383,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.2"
+        "safari": "27.2",
+        "safari_ios": "27.2"
       }
     },
     "spec": [
@@ -14760,9 +14901,10 @@ export const bcdKeys = {
   "api.FontFace.ascentOverride": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
@@ -14780,9 +14922,10 @@ export const bcdKeys = {
   "api.FontFace.descentOverride": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
@@ -14800,9 +14943,10 @@ export const bcdKeys = {
   "api.FontFace.lineGapOverride": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
@@ -14820,16 +14964,18 @@ export const bcdKeys = {
   "css.at-rules.font-face.ascent-override": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
         "edge": "87",
         "firefox": "89",
         "firefox_android": "89",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -14839,16 +14985,18 @@ export const bcdKeys = {
   "css.at-rules.font-face.descent-override": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
         "edge": "87",
         "firefox": "89",
         "firefox_android": "89",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -14858,16 +15006,18 @@ export const bcdKeys = {
   "css.at-rules.font-face.line-gap-override": {
     "parent_feature": "font-metric-overrides",
     "parent_feature_name": "Font metric overrides",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
         "edge": "87",
         "firefox": "89",
         "firefox_android": "89",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -15587,6 +15737,42 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-mixins-1/#function-rule"
     ]
   },
+  "css.types.dashed-function": {
+    "parent_feature": "function",
+    "parent_feature_name": "@function",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "139",
+        "chrome_android": "139",
+        "edge": "139",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-mixins-1/#function-rule"
+    ]
+  },
+  "css.types.type": {
+    "parent_feature": "function",
+    "parent_feature_name": "@function",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "139",
+        "chrome_android": "139",
+        "edge": "139",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-mixins-1/#function-rule"
+    ]
+  },
   "api.GeolocationCoordinates.toJSON": {
     "parent_feature": "geolocation",
     "parent_feature_name": "Geolocation API",
@@ -15632,9 +15818,10 @@ export const bcdKeys = {
   "api.IDBIndex.getAllRecords": {
     "parent_feature": "getallrecords",
     "parent_feature_name": "IndexedDB getAllRecords()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "141",
         "chrome_android": "141",
@@ -15653,9 +15840,10 @@ export const bcdKeys = {
   "api.IDBObjectStore.getAllRecords": {
     "parent_feature": "getallrecords",
     "parent_feature_name": "IndexedDB getAllRecords()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "141",
         "chrome_android": "141",
@@ -15669,6 +15857,54 @@ export const bcdKeys = {
     "spec": [
       "https://w3c.github.io/IndexedDB/#dom-idbindex-getallrecords",
       "https://w3c.github.io/IndexedDB/#dom-idbobjectstore-getallrecords"
+    ]
+  },
+  "api.Document.getBoxQuads": {
+    "parent_feature": "getboxquads",
+    "parent_feature_name": "getBoxQuads()",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "161",
+        "chrome_android": "161",
+        "edge": "161"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/cssom-view-1/"
+    ]
+  },
+  "api.Element.getBoxQuads": {
+    "parent_feature": "getboxquads",
+    "parent_feature_name": "getBoxQuads()",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "161",
+        "chrome_android": "161",
+        "edge": "161"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/cssom-view-1/"
+    ]
+  },
+  "api.Text.getBoxQuads": {
+    "parent_feature": "getboxquads",
+    "parent_feature_name": "getBoxQuads()",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "161",
+        "chrome_android": "161",
+        "edge": "161"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/cssom-view-1/"
     ]
   },
   "api.Element.getHTML": {
@@ -15716,9 +15952,10 @@ export const bcdKeys = {
   "api.Navigator.globalPrivacyControl": {
     "parent_feature": "gpc",
     "parent_feature_name": "Global privacy control",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "159",
         "chrome_android": "159",
@@ -15736,9 +15973,10 @@ export const bcdKeys = {
   "api.WorkerNavigator.globalPrivacyControl": {
     "parent_feature": "gpc",
     "parent_feature_name": "Global privacy control",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "159",
         "chrome_android": "159",
@@ -15756,15 +15994,18 @@ export const bcdKeys = {
   "http.headers.Sec-GPC": {
     "parent_feature": "gpc",
     "parent_feature_name": "Global privacy control",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "159",
         "chrome_android": "159",
         "edge": "159",
         "firefox": "120",
-        "firefox_android": "122"
+        "firefox_android": "122",
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -15774,9 +16015,10 @@ export const bcdKeys = {
   "css.types.gradient.conic-gradient.hue_interpolation_method": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15795,9 +16037,10 @@ export const bcdKeys = {
   "css.types.gradient.conic-gradient.interpolation_color_space": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15816,9 +16059,10 @@ export const bcdKeys = {
   "css.types.gradient.linear-gradient.hue_interpolation_method": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15837,9 +16081,10 @@ export const bcdKeys = {
   "css.types.gradient.linear-gradient.interpolation_color_space": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15858,9 +16103,10 @@ export const bcdKeys = {
   "css.types.gradient.radial-gradient.hue_interpolation_method": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15879,9 +16125,10 @@ export const bcdKeys = {
   "css.types.gradient.radial-gradient.interpolation_color_space": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15900,9 +16147,10 @@ export const bcdKeys = {
   "css.types.gradient.repeating-conic-gradient.hue_interpolation_method": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15921,9 +16169,10 @@ export const bcdKeys = {
   "css.types.gradient.repeating-conic-gradient.interpolation_color_space": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15942,9 +16191,10 @@ export const bcdKeys = {
   "css.types.gradient.repeating-linear-gradient.hue_interpolation_method": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15963,9 +16213,10 @@ export const bcdKeys = {
   "css.types.gradient.repeating-linear-gradient.interpolation_color_space": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -15984,9 +16235,10 @@ export const bcdKeys = {
   "css.types.gradient.repeating-radial-gradient.hue_interpolation_method": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -16005,9 +16257,10 @@ export const bcdKeys = {
   "css.types.gradient.repeating-radial-gradient.interpolation_color_space": {
     "parent_feature": "gradient-interpolation",
     "parent_feature_name": "Gradient interpolation",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -16206,9 +16459,10 @@ export const bcdKeys = {
   "api.HighlightRegistry.highlightsFromPoint": {
     "parent_feature": "highlightsfrompoint",
     "parent_feature_name": "Custom highlights from point",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "140",
         "chrome_android": "140",
@@ -16509,7 +16763,8 @@ export const bcdKeys = {
       "support": {
         "chrome": "157",
         "chrome_android": "157",
-        "edge": "157"
+        "edge": "157",
+        "firefox": "preview"
       }
     },
     "spec": [
@@ -16589,7 +16844,8 @@ export const bcdKeys = {
       "support": {
         "chrome": "157",
         "chrome_android": "157",
-        "edge": "157"
+        "edge": "157",
+        "firefox": "preview"
       }
     },
     "spec": [
@@ -17036,9 +17292,10 @@ export const bcdKeys = {
   "css.properties.hyphenate-limit-chars": {
     "parent_feature": "hyphenate-limit-chars",
     "parent_feature_name": "Hyphenate limit chars",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "109",
         "chrome_android": "109",
@@ -17056,9 +17313,10 @@ export const bcdKeys = {
   "css.properties.hyphenate-limit-chars.auto": {
     "parent_feature": "hyphenate-limit-chars",
     "parent_feature_name": "Hyphenate limit chars",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "109",
         "chrome_android": "109",
@@ -17166,7 +17424,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -17830,9 +18089,10 @@ export const bcdKeys = {
   "javascript.builtins.Iterator.includes": {
     "parent_feature": "iterator-includes",
     "parent_feature_name": "Iterator includes()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "154",
         "chrome_android": "154",
@@ -17850,9 +18110,10 @@ export const bcdKeys = {
   "javascript.builtins.Iterator.join": {
     "parent_feature": "iterator-join",
     "parent_feature_name": "Iterator join()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "153",
         "chrome_android": "153",
@@ -17870,9 +18131,10 @@ export const bcdKeys = {
   "javascript.builtins.Iterator.zip": {
     "parent_feature": "iterator-zip-zipkeyed",
     "parent_feature_name": "Iterator.zip() and Iterator.zipKeyed()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "153",
         "chrome_android": "153",
@@ -17890,9 +18152,10 @@ export const bcdKeys = {
   "javascript.builtins.Iterator.zipKeyed": {
     "parent_feature": "iterator-zip-zipkeyed",
     "parent_feature_name": "Iterator.zip() and Iterator.zipKeyed()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "153",
         "chrome_android": "153",
@@ -18140,6 +18403,7 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "preview",
         "safari": "preview"
       }
     },
@@ -18154,6 +18418,7 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "preview",
         "safari": "preview"
       }
     },
@@ -18329,9 +18594,10 @@ export const bcdKeys = {
   "css.selectors.marker": {
     "parent_feature": "marker",
     "parent_feature_name": "::marker",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "86",
         "chrome_android": "86",
@@ -18349,9 +18615,10 @@ export const bcdKeys = {
   "css.selectors.marker.animation_and_transition_support": {
     "parent_feature": "marker",
     "parent_feature_name": "::marker",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "86",
         "chrome_android": "86",
@@ -18919,12 +19186,34 @@ export const bcdKeys = {
       "https://drafts.csswg.org/motion-1/"
     ]
   },
+  "api.NavigateEvent.intercept.precommitHandler_option": {
+    "parent_feature": "navigation-precommit-handlers",
+    "parent_feature_name": "Navigation precommit handlers",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "141",
+        "chrome_android": "141",
+        "edge": "141",
+        "firefox": "147",
+        "firefox_android": "147",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/nav-history-apis.html#dom-navigationinterceptoptions-precommithandler"
+    ]
+  },
   "api.NavigationPrecommitController": {
     "parent_feature": "navigation-precommit-handlers",
     "parent_feature_name": "Navigation precommit handlers",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "141",
         "chrome_android": "141",
@@ -18942,9 +19231,10 @@ export const bcdKeys = {
   "api.NavigationPrecommitController.addHandler": {
     "parent_feature": "navigation-precommit-handlers",
     "parent_feature_name": "Navigation precommit handlers",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "146",
         "chrome_android": "146",
@@ -18962,9 +19252,10 @@ export const bcdKeys = {
   "api.NavigationPrecommitController.redirect": {
     "parent_feature": "navigation-precommit-handlers",
     "parent_feature_name": "Navigation precommit handlers",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "141",
         "chrome_android": "141",
@@ -20930,9 +21221,10 @@ export const bcdKeys = {
   "api.HTMLElement.popover.hint": {
     "parent_feature": "popover-hint",
     "parent_feature_name": "popover=\"hint\"",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "151",
         "chrome_android": "151",
@@ -20950,9 +21242,10 @@ export const bcdKeys = {
   "html.global_attributes.popover.hint": {
     "parent_feature": "popover-hint",
     "parent_feature_name": "popover=\"hint\"",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "151",
         "chrome_android": "151",
@@ -21013,7 +21306,7 @@ export const bcdKeys = {
   "css.types.random": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": "low",
       "baseline_low_date": "2026-11-24",
@@ -21034,7 +21327,7 @@ export const bcdKeys = {
   "css.types.random.auto": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": "low",
       "baseline_low_date": "2026-11-24",
@@ -21055,7 +21348,7 @@ export const bcdKeys = {
   "css.types.random.dashed-ident": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": "low",
       "baseline_low_date": "2026-11-24",
@@ -21076,7 +21369,7 @@ export const bcdKeys = {
   "css.types.random.element-scoped": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": "low",
       "baseline_low_date": "2026-11-24",
@@ -21097,7 +21390,7 @@ export const bcdKeys = {
   "css.types.random.fixed": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": "low",
       "baseline_low_date": "2026-11-24",
@@ -21118,9 +21411,10 @@ export const bcdKeys = {
   "css.types.random.property-index-scoped": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "156",
         "chrome_android": "156",
@@ -21138,9 +21432,10 @@ export const bcdKeys = {
   "css.types.random.property-scoped": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "156",
         "chrome_android": "156",
@@ -21211,7 +21506,8 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "firefox": "161",
-        "firefox_android": "161"
+        "firefox_android": "161",
+        "safari": "preview"
       }
     },
     "spec": [
@@ -21226,7 +21522,8 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "firefox": "161",
-        "firefox_android": "161"
+        "firefox_android": "161",
+        "safari": "preview"
       }
     },
     "spec": [
@@ -21259,7 +21556,8 @@ export const bcdKeys = {
         "chrome_android": "113",
         "edge": "113",
         "firefox": "161",
-        "firefox_android": "161"
+        "firefox_android": "161",
+        "safari": "preview"
       }
     },
     "spec": [
@@ -21274,7 +21572,8 @@ export const bcdKeys = {
       "baseline": false,
       "support": {
         "firefox": "161",
-        "firefox_android": "161"
+        "firefox_android": "161",
+        "safari": "preview"
       }
     },
     "spec": [
@@ -23336,9 +23635,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.difference": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23357,9 +23657,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.intersection": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23378,9 +23679,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.isDisjointFrom": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23399,9 +23701,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.isSubsetOf": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23420,9 +23723,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.isSupersetOf": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23441,9 +23745,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.symmetricDifference": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23462,9 +23767,10 @@ export const bcdKeys = {
   "javascript.builtins.Set.union": {
     "parent_feature": "set-methods",
     "parent_feature_name": "Set methods",
-    "parent_feature_baseline": "low",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23600,25 +23906,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/input.html#dom-input-showpicker"
-    ]
-  },
-  "api.Request.destination.speculationrules": {
-    "parent_feature": "speculation-rules",
-    "parent_feature_name": "Speculation rules",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "121",
-        "chrome_android": "121",
-        "edge": "121",
-        "safari": "27.3",
-        "safari_ios": "27.3"
-      }
-    },
-    "spec": [
-      "https://html.spec.whatwg.org/multipage/speculative-loading.html#speculation-rules",
-      "https://wicg.github.io/nav-speculation/prerendering.html"
     ]
   },
   "html.elements.script.type.speculationrules": {
@@ -25347,9 +25634,10 @@ export const bcdKeys = {
   "css.at-rules.supports.at-rule": {
     "parent_feature": "supports-at-rule",
     "parent_feature_name": "at-rule()",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "148",
         "chrome_android": "148",
@@ -25422,6 +25710,22 @@ export const bcdKeys = {
       "https://w3c.github.io/svgwg/svg2-draft/"
     ]
   },
+  "api.SVGScriptElement.crossOrigin": {
+    "parent_feature": "svg",
+    "parent_feature_name": "SVG",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "14",
+        "firefox_android": "14",
+        "safari": "preview"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/svgwg/svg2-draft/"
+    ]
+  },
   "css.properties.rx": {
     "parent_feature": "svg",
     "parent_feature_name": "SVG",
@@ -25477,6 +25781,24 @@ export const bcdKeys = {
         "firefox_android": "61",
         "safari": "27.3",
         "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/svgwg/svg2-draft/"
+    ]
+  },
+  "svg.elements.use.omit_external_fragment": {
+    "parent_feature": "svg",
+    "parent_feature_name": "SVG",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": false,
+      "support": {
+        "chrome": "137",
+        "chrome_android": "137",
+        "edge": "137",
+        "safari": "27",
+        "safari_ios": "27"
       }
     },
     "spec": [
@@ -25618,9 +25940,10 @@ export const bcdKeys = {
   "javascript.builtins.Date.toTemporalInstant": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25638,9 +25961,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25658,9 +25982,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25678,9 +26003,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.Duration": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25698,9 +26024,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.abs": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25718,9 +26045,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25738,9 +26066,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.blank": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25758,9 +26087,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25778,9 +26108,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.days": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25798,9 +26129,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25818,9 +26150,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.hours": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25838,9 +26171,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.microseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25858,9 +26192,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.milliseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25878,9 +26213,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.minutes": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25898,9 +26234,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.months": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25918,9 +26255,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.nanoseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25938,9 +26276,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.negated": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25958,9 +26297,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.round": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25978,9 +26318,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.seconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -25998,9 +26339,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.sign": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26018,9 +26360,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26038,9 +26381,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26058,9 +26402,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26078,9 +26423,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26098,9 +26444,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.total": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26118,9 +26465,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26138,9 +26486,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.weeks": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26158,9 +26507,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26178,9 +26528,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Duration.years": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26198,9 +26549,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26218,9 +26570,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.Instant": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26238,9 +26591,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26258,9 +26612,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26278,9 +26633,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.epochMilliseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26298,9 +26654,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.epochNanoseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26318,9 +26675,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26338,9 +26696,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26358,9 +26717,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.fromEpochMilliseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26378,9 +26738,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.fromEpochNanoseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26398,9 +26759,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.round": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26418,9 +26780,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.since": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26438,9 +26801,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26458,9 +26822,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26478,9 +26843,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26498,9 +26864,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26518,9 +26885,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.toZonedDateTimeISO": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26538,9 +26906,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.until": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26558,9 +26927,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Instant.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26578,9 +26948,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26598,9 +26969,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now.instant": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26618,9 +26990,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now.plainDateISO": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26638,9 +27011,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now.plainDateTimeISO": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26658,9 +27032,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now.plainTimeISO": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26678,9 +27053,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now.timeZoneId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26698,9 +27074,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.Now.zonedDateTimeISO": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26718,9 +27095,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26738,9 +27116,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.PlainDate": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26758,9 +27137,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26778,9 +27158,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.calendarId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26798,9 +27179,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26818,9 +27200,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.day": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26838,9 +27221,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.dayOfWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26858,9 +27242,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.dayOfYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26878,9 +27263,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.daysInMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26898,9 +27284,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.daysInWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26918,9 +27305,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.daysInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26938,9 +27326,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26958,9 +27347,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.era": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26978,9 +27368,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.eraYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -26998,9 +27389,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27018,9 +27410,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.inLeapYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27038,9 +27431,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.month": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27058,9 +27452,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.monthCode": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27078,9 +27473,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.monthsInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27098,9 +27494,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.since": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27118,9 +27515,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27138,9 +27536,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27158,9 +27557,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27178,9 +27578,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toPlainDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27198,9 +27599,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toPlainMonthDay": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27218,9 +27620,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toPlainYearMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27238,9 +27641,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27258,9 +27662,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.toZonedDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27278,9 +27683,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.until": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27298,9 +27704,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27318,9 +27725,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.weekOfYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27338,9 +27746,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27358,7 +27767,7 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.withCalendar": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": false,
       "support": {
@@ -27376,9 +27785,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.year": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27396,9 +27806,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDate.yearOfWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27416,9 +27827,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27436,9 +27848,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.PlainDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27456,9 +27869,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27476,9 +27890,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.calendarId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27496,9 +27911,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27516,9 +27932,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.day": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27536,9 +27953,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.dayOfWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27556,9 +27974,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.dayOfYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27576,9 +27995,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.daysInMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27596,9 +28016,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.daysInWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27616,9 +28037,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.daysInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27636,9 +28058,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27656,9 +28079,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.era": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27676,9 +28100,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.eraYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27696,9 +28121,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27716,9 +28142,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.hour": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27736,9 +28163,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.inLeapYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27756,9 +28184,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.microsecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27776,9 +28205,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.millisecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27796,9 +28226,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.minute": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27816,9 +28247,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.month": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27836,9 +28268,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.monthCode": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27856,9 +28289,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.monthsInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27876,9 +28310,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.nanosecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27896,9 +28331,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.round": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27916,9 +28352,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.second": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27936,9 +28373,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.since": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27956,9 +28394,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27976,9 +28415,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -27996,9 +28436,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28016,9 +28457,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.toPlainDate": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28036,9 +28478,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.toPlainTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28056,9 +28499,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28076,9 +28520,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.toZonedDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28096,9 +28541,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.until": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28116,9 +28562,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28136,9 +28583,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.weekOfYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28156,9 +28604,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28176,7 +28625,7 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.withCalendar": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": false,
       "support": {
@@ -28194,9 +28643,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.withPlainTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28214,9 +28664,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.year": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28234,9 +28685,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainDateTime.yearOfWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28254,9 +28706,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28274,9 +28727,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.PlainMonthDay": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28294,9 +28748,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.calendarId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28314,9 +28769,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.day": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28334,9 +28790,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28354,9 +28811,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28374,9 +28832,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.monthCode": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28394,9 +28853,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28414,9 +28874,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28434,9 +28895,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.toPlainDate": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28454,9 +28916,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28474,9 +28937,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28494,9 +28958,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainMonthDay.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28514,9 +28979,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28534,9 +29000,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.PlainTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28554,9 +29021,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28574,9 +29042,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28594,9 +29063,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28614,9 +29084,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28634,9 +29105,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.hour": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28654,9 +29126,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.microsecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28674,9 +29147,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.millisecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28694,9 +29168,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.minute": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28714,9 +29189,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.nanosecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28734,9 +29210,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.round": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28754,9 +29231,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.second": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28774,9 +29252,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.since": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28794,9 +29273,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28814,9 +29294,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28834,9 +29315,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28854,9 +29336,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28874,9 +29357,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.until": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28894,9 +29378,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28914,9 +29399,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainTime.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28934,9 +29420,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28954,9 +29441,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.PlainYearMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28974,9 +29462,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -28994,9 +29483,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.calendarId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29014,9 +29504,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29034,9 +29525,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.daysInMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29054,9 +29546,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.daysInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29074,9 +29567,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29094,9 +29588,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.era": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29114,9 +29609,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.eraYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29134,9 +29630,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29154,9 +29651,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.inLeapYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29174,9 +29672,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.month": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29194,9 +29693,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.monthCode": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29214,9 +29714,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.monthsInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29234,9 +29735,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.since": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29254,9 +29756,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29274,9 +29777,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29294,9 +29798,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29314,9 +29819,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.toPlainDate": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29334,9 +29840,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29354,9 +29861,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.until": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29374,9 +29882,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29394,9 +29903,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29414,9 +29924,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.PlainYearMonth.year": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29434,9 +29945,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29454,9 +29966,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.ZonedDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29474,9 +29987,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.add": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29494,9 +30008,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.calendarId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29514,9 +30029,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.compare": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29534,9 +30050,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.day": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29554,9 +30071,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.dayOfWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29574,9 +30092,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.dayOfYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29594,9 +30113,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.daysInMonth": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29614,9 +30134,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.daysInWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29634,9 +30155,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.daysInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29654,9 +30176,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.epochMilliseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29674,9 +30197,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.epochNanoseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29694,9 +30218,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.equals": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29714,9 +30239,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.era": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29734,9 +30260,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.eraYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29754,9 +30281,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.from": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29774,9 +30302,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.getTimeZoneTransition": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29794,9 +30323,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.hour": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29814,9 +30344,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.hoursInDay": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29834,9 +30365,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.inLeapYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29854,9 +30386,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.microsecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29874,9 +30407,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.millisecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29894,9 +30428,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.minute": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29914,9 +30449,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.month": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29934,9 +30470,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.monthCode": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29954,9 +30491,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.monthsInYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29974,9 +30512,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.nanosecond": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -29994,9 +30533,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.offset": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30014,9 +30554,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.offsetNanoseconds": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30034,9 +30575,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.round": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30054,9 +30596,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.second": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30074,9 +30617,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.since": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30094,9 +30638,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.startOfDay": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30114,9 +30659,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.subtract": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30134,9 +30680,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.timeZoneId": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30154,9 +30701,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toInstant": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30174,9 +30722,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toJSON": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30194,9 +30743,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toLocaleString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30214,9 +30764,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toPlainDate": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30234,9 +30785,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toPlainDateTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30254,9 +30806,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toPlainTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30274,9 +30827,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.toString": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30294,9 +30848,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.until": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30314,9 +30869,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.valueOf": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30334,9 +30890,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.weekOfYear": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30354,9 +30911,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.with": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30374,7 +30932,7 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.withCalendar": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
       "baseline": false,
       "support": {
@@ -30392,9 +30950,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.withPlainTime": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30412,9 +30971,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.withTimeZone": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30432,9 +30992,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.year": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30452,9 +31013,10 @@ export const bcdKeys = {
   "javascript.builtins.Temporal.ZonedDateTime.yearOfWeek": {
     "parent_feature": "temporal",
     "parent_feature_name": "Temporal",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -30513,7 +31075,8 @@ export const bcdKeys = {
     "parent_feature_name": "text-decoration-inset",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "157",
         "chrome_android": "157",
@@ -30533,7 +31096,8 @@ export const bcdKeys = {
     "parent_feature_name": "text-decoration-inset",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "157",
         "chrome_android": "157",
@@ -30551,9 +31115,10 @@ export const bcdKeys = {
   "javascript.statements.import.import_attributes.type_text": {
     "parent_feature": "text-modules",
     "parent_feature_name": "Text import attributes",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "155",
         "chrome_android": "155",
@@ -31044,16 +31609,18 @@ export const bcdKeys = {
   "css.properties.user-select": {
     "parent_feature": "user-select",
     "parent_feature_name": "user-select",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "54",
         "chrome_android": "54",
         "edge": "79",
         "firefox": "69",
         "firefox_android": "79",
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -31063,16 +31630,18 @@ export const bcdKeys = {
   "css.properties.user-select.all": {
     "parent_feature": "user-select",
     "parent_feature_name": "user-select",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "54",
         "chrome_android": "54",
         "edge": "79",
         "firefox": "69",
         "firefox_android": "79",
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -31082,16 +31651,18 @@ export const bcdKeys = {
   "css.properties.user-select.auto": {
     "parent_feature": "user-select",
     "parent_feature_name": "user-select",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "54",
         "chrome_android": "54",
         "edge": "79",
         "firefox": "69",
         "firefox_android": "79",
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -31101,16 +31672,18 @@ export const bcdKeys = {
   "css.properties.user-select.none": {
     "parent_feature": "user-select",
     "parent_feature_name": "user-select",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "54",
         "chrome_android": "54",
         "edge": "79",
         "firefox": "69",
         "firefox_android": "79",
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -31120,16 +31693,18 @@ export const bcdKeys = {
   "css.properties.user-select.text": {
     "parent_feature": "user-select",
     "parent_feature_name": "user-select",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "54",
         "chrome_android": "54",
         "edge": "79",
         "firefox": "69",
         "firefox_android": "79",
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -31331,13 +31906,16 @@ export const bcdKeys = {
     "parent_feature_name": "View transitions",
     "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-08",
       "support": {
         "chrome": "124",
         "chrome_android": "124",
         "edge": "124",
         "firefox": "162",
-        "firefox_android": "162"
+        "firefox_android": "162",
+        "safari": "26.4",
+        "safari_ios": "26.4"
       }
     },
     "spec": [
@@ -31349,14 +31927,16 @@ export const bcdKeys = {
     "parent_feature_name": "Exception handling (WebAssembly)",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "95",
         "chrome_android": "95",
         "edge": "95",
         "firefox": "100",
         "firefox_android": "100",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -31368,7 +31948,8 @@ export const bcdKeys = {
     "parent_feature_name": "Exception handling (WebAssembly)",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "95",
         "chrome_android": "95",
@@ -31534,9 +32115,10 @@ export const bcdKeys = {
   "webassembly.memory64": {
     "parent_feature": "wasm-memory64",
     "parent_feature_name": "Memory64 (WebAssembly)",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -31551,12 +32133,160 @@ export const bcdKeys = {
       "https://webassembly.github.io/memory64/core/bikeshed/"
     ]
   },
+  "webassembly.instructions.memory_copy.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
+  "webassembly.instructions.memory_fill.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
+  "webassembly.instructions.memory_grow.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
+  "webassembly.instructions.memory_init.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
+  "webassembly.instructions.memory_load.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
+  "webassembly.instructions.memory_size.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
+  "webassembly.instructions.memory_store.multi_memory": {
+    "parent_feature": "wasm-multi-memory",
+    "parent_feature_name": "Multi-memory (WebAssembly)",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
+      "support": {
+        "chrome": "120",
+        "chrome_android": "120",
+        "edge": "120",
+        "firefox": "125",
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
+    ]
+  },
   "webassembly.multiMemory": {
     "parent_feature": "wasm-multi-memory",
     "parent_feature_name": "Multi-memory (WebAssembly)",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "120",
         "chrome_android": "120",
@@ -31574,9 +32304,10 @@ export const bcdKeys = {
   "webassembly.relaxed-SIMD": {
     "parent_feature": "wasm-simd-relaxed",
     "parent_feature_name": "Relaxed-width SIMD (WebAssembly)",
-    "parent_feature_baseline": false,
+    "parent_feature_baseline": "low",
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "114",
         "chrome_android": "114",
@@ -31820,7 +32551,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31840,7 +32572,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31860,7 +32593,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31880,7 +32614,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31900,7 +32635,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31920,7 +32656,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31940,7 +32677,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31960,7 +32698,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -31980,7 +32719,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32000,7 +32740,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32020,7 +32761,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32040,7 +32782,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32060,7 +32803,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32080,7 +32824,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32100,7 +32845,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32120,7 +32866,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32140,7 +32887,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32160,7 +32908,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32180,7 +32929,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -32200,7 +32950,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebCodecs",
     "parent_feature_baseline": false,
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "94",
         "chrome_android": "94",
@@ -33888,7 +34639,8 @@ export const bcdKeys = {
     "parent_feature_name": "WebVTT",
     "parent_feature_baseline": "high",
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "63",
@@ -34021,7 +34773,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34035,7 +34788,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34049,7 +34803,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34063,7 +34818,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34077,7 +34833,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34108,7 +34865,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34122,7 +34880,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [
@@ -34136,7 +34895,8 @@ export const bcdKeys = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     },
     "spec": [

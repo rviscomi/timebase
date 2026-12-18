@@ -1568,6 +1568,10 @@ export const browsers = {
       {
         "date": "2027-01-21",
         "version": "161"
+      },
+      {
+        "date": "2027-02-04",
+        "version": "162"
       }
     ]
   },
@@ -3109,8 +3113,12 @@ export const browsers = {
         "version": "27.2"
       },
       {
-        "date": "null",
+        "date": "2026-12-14",
         "version": "27.3"
+      },
+      {
+        "date": "null",
+        "version": "27.4"
       },
       {
         "date": "null",
@@ -3362,8 +3370,12 @@ export const browsers = {
         "version": "27.2"
       },
       {
-        "date": "null",
+        "date": "2026-12-14",
         "version": "27.3"
+      },
+      {
+        "date": "null",
+        "version": "27.4"
       }
     ]
   }
@@ -4715,7 +4727,8 @@ export const features = {
       "https://w3c.github.io/clipboard-apis/#async-clipboard-api"
     ],
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "76",
@@ -4845,7 +4858,8 @@ export const features = {
       "https://drafts.csswg.org/css-values-5/#attr-notation"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -6788,9 +6802,7 @@ export const features = {
       "baseline": false,
       "support": {
         "firefox": "138",
-        "firefox_android": "138",
-        "safari": "17",
-        "safari_ios": "17"
+        "firefox_android": "138"
       }
     }
   },
@@ -7008,7 +7020,8 @@ export const features = {
       "https://html.spec.whatwg.org/multipage/interaction.html#close-requests-and-close-watchers"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "126",
         "chrome_android": "126",
@@ -8100,7 +8113,8 @@ export const features = {
         "chrome_android": "139",
         "edge": "139",
         "firefox": "preview",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -9168,7 +9182,8 @@ export const features = {
       "https://html.spec.whatwg.org/multipage/interactive-elements.html#attr-dialog-closedby"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -10172,7 +10187,8 @@ export const features = {
       "https://tc39.es/proposal-async-explicit-resource-management/"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "134",
         "chrome_android": "134",
@@ -10672,12 +10688,14 @@ export const features = {
       "https://fetch.spec.whatwg.org/#concept-body-stream"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "105",
         "chrome_android": "105",
         "edge": "105",
-        "firefox": "preview",
+        "firefox": "162",
+        "firefox_android": "162",
         "safari": "27.3",
         "safari_ios": "27.3"
       }
@@ -10709,7 +10727,8 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.2"
+        "safari": "27.2",
+        "safari_ios": "27.2"
       }
     }
   },
@@ -11411,14 +11430,16 @@ export const features = {
       "https://drafts.csswg.org/css-fonts-4/#font-metrics-override-desc"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "87",
         "chrome_android": "87",
         "edge": "87",
         "firefox": "89",
         "firefox_android": "89",
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -12056,7 +12077,9 @@ export const features = {
       "support": {
         "chrome": "139",
         "chrome_android": "139",
-        "edge": "139"
+        "edge": "139",
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -12333,7 +12356,8 @@ export const features = {
       "https://w3c.github.io/IndexedDB/#dom-idbobjectstore-getallrecords"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "141",
         "chrome_android": "141",
@@ -12354,7 +12378,11 @@ export const features = {
     ],
     "status": {
       "baseline": false,
-      "support": {}
+      "support": {
+        "chrome": "161",
+        "chrome_android": "161",
+        "edge": "161"
+      }
     }
   },
   "gethtml": {
@@ -12476,13 +12504,16 @@ export const features = {
       "https://w3c.github.io/gpc/"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "159",
         "chrome_android": "159",
         "edge": "159",
         "firefox": "120",
-        "firefox_android": "122"
+        "firefox_android": "122",
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -12494,7 +12525,8 @@ export const features = {
       "https://drafts.csswg.org/css-color-4/#interpolation-space"
     ],
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "111",
@@ -12891,7 +12923,8 @@ export const features = {
       "https://drafts.csswg.org/css-highlight-api-1/#dom-highlightregistry-highlightsfrompoint"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "140",
         "chrome_android": "140",
@@ -13296,7 +13329,8 @@ export const features = {
       "https://drafts.csswg.org/css-text-4/#hyphenate-char-limits"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "109",
         "chrome_android": "109",
@@ -13749,7 +13783,8 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "preview"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -15002,7 +15037,8 @@ export const features = {
       "https://tc39.es/proposal-iterator-includes/#sec-iterator.prototype.includes"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "154",
         "chrome_android": "154",
@@ -15022,7 +15058,8 @@ export const features = {
       "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-iterator.prototype.join"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "153",
         "chrome_android": "153",
@@ -15063,7 +15100,8 @@ export const features = {
       "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-iterator.zip"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "153",
         "chrome_android": "153",
@@ -15765,6 +15803,7 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
+        "firefox": "preview",
         "safari": "preview"
       }
     }
@@ -16409,7 +16448,8 @@ export const features = {
       "https://drafts.csswg.org/css-pseudo-4/#marker-pseudo"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "86",
         "chrome_android": "86",
@@ -17368,13 +17408,16 @@ export const features = {
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html#dom-navigationinterceptoptions-precommithandler"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "146",
         "chrome_android": "146",
         "edge": "146",
         "firefox": "148",
-        "firefox_android": "148"
+        "firefox_android": "148",
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -19360,7 +19403,8 @@ export const features = {
       "https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "151",
         "chrome_android": "151",
@@ -20109,7 +20153,8 @@ export const features = {
       "https://drafts.csswg.org/css-values-5/#random"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "156",
         "chrome_android": "156",
@@ -22348,7 +22393,8 @@ export const features = {
       "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-properties-of-the-set-prototype-object"
     ],
     "status": {
-      "baseline": "low",
+      "baseline": "high",
+      "baseline_high_date": "2026-12-11",
       "baseline_low_date": "2024-06-11",
       "support": {
         "chrome": "122",
@@ -23916,7 +23962,8 @@ export const features = {
       "https://drafts.csswg.org/css-conditional-5/#typedef-supports-at-rule-fn"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "148",
         "chrome_android": "148",
@@ -24353,7 +24400,8 @@ export const features = {
       "https://tc39.es/proposal-temporal/"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "144",
         "chrome_android": "144",
@@ -24503,11 +24551,7 @@ export const features = {
       "support": {
         "chrome": "157",
         "chrome_android": "157",
-        "edge": "157",
-        "firefox": "146",
-        "firefox_android": "146",
-        "safari": "27.3",
-        "safari_ios": "27.3"
+        "edge": "157"
       }
     }
   },
@@ -24783,7 +24827,8 @@ export const features = {
       "https://tc39.es/proposal-import-text/"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "155",
         "chrome_android": "155",
@@ -26055,14 +26100,16 @@ export const features = {
       "https://drafts.csswg.org/css-ui-4/#content-selection"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "54",
         "chrome_android": "54",
         "edge": "79",
         "firefox": "69",
         "firefox_android": "79",
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -26616,7 +26663,8 @@ export const features = {
       "https://webassembly.github.io/memory64/core/bikeshed/"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "133",
         "chrome_android": "133",
@@ -26636,13 +26684,16 @@ export const features = {
       "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "120",
         "chrome_android": "120",
         "edge": "120",
         "firefox": "125",
-        "firefox_android": "125"
+        "firefox_android": "125",
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -26786,7 +26837,8 @@ export const features = {
       "https://github.com/WebAssembly/relaxed-simd/blob/main/proposals/relaxed-simd/Overview.md"
     ],
     "status": {
-      "baseline": false,
+      "baseline": "low",
+      "baseline_low_date": "2026-12-14",
       "support": {
         "chrome": "114",
         "chrome_android": "114",
@@ -28332,7 +28384,8 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
@@ -28611,7 +28664,8 @@ export const features = {
     "status": {
       "baseline": false,
       "support": {
-        "safari": "27.3"
+        "safari": "27.3",
+        "safari_ios": "27.3"
       }
     }
   },
