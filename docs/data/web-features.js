@@ -13920,6 +13920,22 @@ export const features = {
       }
     }
   },
+  "inherit-function": {
+    "description_html": "The <code>inherit()</code> CSS function returns the computed value of a parent element's custom property or an optional fallback value. Not to be confused with the <code>inherit</code> keyword.",
+    "kind": "feature",
+    "name": "inherit()",
+    "spec": [
+      "https://drafts.csswg.org/css-values-5/#inherit-notation"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    }
+  },
   "inherit-value": {
     "description_html": "The <code>inherit</code> keyword resets any CSS property to the computed value of that property from the parent element.",
     "kind": "feature",
@@ -17622,6 +17638,23 @@ export const features = {
         "firefox_android": "22",
         "safari": "7",
         "safari_ios": "16.4"
+      }
+    }
+  },
+  "notifications-navigate": {
+    "description_html": "The <code>navigate</code> option for the <code>Notification()</code> and <code>showNotification()</code> APIs sets a URL to open when a user activates a notification or one of its action buttons. You can use it to navigate the user directly to an order, calendar event, or conversation without a JavaScript click handler.",
+    "kind": "feature",
+    "name": "Notification navigation URLs",
+    "spec": [
+      "https://notifications.spec.whatwg.org/#notification-navigation-url"
+    ],
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "158",
+        "firefox_android": "158",
+        "safari": "18.5",
+        "safari_ios": "18.5"
       }
     }
   },

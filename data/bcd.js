@@ -17512,6 +17512,22 @@ export const bcdKeys = {
       "https://w3c.github.io/IndexedDB/"
     ]
   },
+  "css.types.inherit": {
+    "parent_feature": "inherit-function",
+    "parent_feature_name": "inherit()",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "preview",
+        "safari": "27.3",
+        "safari_ios": "27.3"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-values-5/#inherit-notation"
+    ]
+  },
   "api.HTMLInputElement.alpha": {
     "parent_feature": "input-color-alpha",
     "parent_feature_name": "alpha and colorspace attributes for <input type=color>",
@@ -19284,6 +19300,55 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-navigation-1/#navigation-source-pseudo-class"
+    ]
+  },
+  "api.Notification.Notification.options_parameter.navigate": {
+    "parent_feature": "notifications-navigate",
+    "parent_feature_name": "Notification navigation URLs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "158",
+        "firefox_android": "158",
+        "safari": "18.5"
+      }
+    },
+    "spec": [
+      "https://notifications.spec.whatwg.org/#notification-navigation-url"
+    ]
+  },
+  "api.Notification.navigate": {
+    "parent_feature": "notifications-navigate",
+    "parent_feature_name": "Notification navigation URLs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "158",
+        "firefox_android": "158",
+        "safari": "18.5"
+      }
+    },
+    "spec": [
+      "https://notifications.spec.whatwg.org/#notification-navigation-url"
+    ]
+  },
+  "api.ServiceWorkerRegistration.showNotification.options_navigate_parameter": {
+    "parent_feature": "notifications-navigate",
+    "parent_feature_name": "Notification navigation URLs",
+    "parent_feature_baseline": false,
+    "status": {
+      "baseline": false,
+      "support": {
+        "firefox": "158",
+        "firefox_android": "158",
+        "safari": "18.5",
+        "safari_ios": "18.5"
+      }
+    },
+    "spec": [
+      "https://notifications.spec.whatwg.org/#notification-navigation-url"
     ]
   },
   "api.CSS.Hz_static": {
