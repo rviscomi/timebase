@@ -405,7 +405,7 @@
   },
   "flexbox-flex-wrap-balance": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/906",
-    "votes": 74
+    "votes": 75
   },
   "flow-start-flow-end": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/987",
@@ -593,7 +593,7 @@
   },
   "interpolate-size": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/253",
-    "votes": 105
+    "votes": 106
   },
   "intersection-observer-v2": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/98",
@@ -649,7 +649,7 @@
   },
   "local-fonts": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/174",
-    "votes": 11
+    "votes": 12
   },
   "local-network-access": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/367",
@@ -1101,7 +1101,7 @@
   },
   "template-for": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/908",
-    "votes": 36
+    "votes": 37
   },
   "text-autospace": {
     "url": "https://github.com/web-platform-dx/developer-signals/issues/284",
