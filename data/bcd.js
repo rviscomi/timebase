@@ -3381,28 +3381,6 @@ export const browsers = {
   }
 };
 export const bcdKeys = {
-  "api.AbortSignal.any_static": {
-    "parent_feature": "abortsignal-any",
-    "parent_feature_name": "AbortSignal.any()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "116",
-        "chrome_android": "116",
-        "edge": "116",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://dom.spec.whatwg.org/#dom-abortsignal-any"
-    ]
-  },
   "api.AbortSignal.timeout_static": {
     "parent_feature": "abortsignal-timeout",
     "parent_feature_name": "AbortSignal.timeout()",
@@ -3447,27 +3425,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-align-3/#align-justify-content"
     ]
   },
-  "css.types.color.alpha": {
-    "parent_feature": "alpha",
-    "parent_feature_name": "alpha()",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152",
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-color-5/#relative-alpha"
-    ]
-  },
   "css.properties.content.alt_text": {
     "parent_feature": "alt-text-generated-content",
     "parent_feature_name": "Alt text for generated content",
@@ -3487,90 +3444,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-content-3/#alt"
-    ]
-  },
-  "css.properties.position-anchor": {
-    "parent_feature": "anchor-positioning",
-    "parent_feature_name": "Anchor positioning",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "151",
-        "chrome_android": "151",
-        "edge": "151",
-        "firefox": "151",
-        "firefox_android": "151",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-anchor-position-1/#anchoring"
-    ]
-  },
-  "css.properties.position-anchor.auto": {
-    "parent_feature": "anchor-positioning",
-    "parent_feature_name": "Anchor positioning",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "151",
-        "chrome_android": "151",
-        "edge": "151",
-        "firefox": "151",
-        "firefox_android": "151",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-anchor-position-1/#anchoring"
-    ]
-  },
-  "css.properties.position-anchor.none": {
-    "parent_feature": "anchor-positioning",
-    "parent_feature_name": "Anchor positioning",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "151",
-        "chrome_android": "151",
-        "edge": "151",
-        "firefox": "151",
-        "firefox_android": "151",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-anchor-position-1/#anchoring"
-    ]
-  },
-  "css.properties.position-anchor.normal": {
-    "parent_feature": "anchor-positioning",
-    "parent_feature_name": "Anchor positioning",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "151",
-        "chrome_android": "151",
-        "edge": "151",
-        "firefox": "151",
-        "firefox_android": "151",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-anchor-position-1/#anchoring"
     ]
   },
   "css.properties.position-visibility.anchor-valid": {
@@ -3641,46 +3514,6 @@ export const bcdKeys = {
       "reason_html": "The <code>anchors-valid</code> and <code>anchors-visible</code> values were renamed to the singular <code>anchor-valid</code> and <code>anchor-visible</code> values, since they refer to one anchor at a time."
     }
   },
-  "css.properties.anchor-name.position_after_layout": {
-    "parent_feature": "anchor-positioning-transforms",
-    "parent_feature_name": "Anchor positioning transforms",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "144",
-        "chrome_android": "144",
-        "edge": "144",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-anchor-position-1/#anchoring"
-    ]
-  },
-  "api.CSSKeyframesRule.length": {
-    "parent_feature": "animations-css",
-    "parent_feature_name": "Animations (CSS)",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-22",
-      "baseline_low_date": "2024-03-22",
-      "support": {
-        "chrome": "123",
-        "chrome_android": "123",
-        "edge": "123",
-        "firefox": "109",
-        "firefox_android": "109",
-        "safari": "17",
-        "safari_ios": "17"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-animations-2/"
-    ]
-  },
   "css.at-rules.keyframes.named_range_keyframes": {
     "parent_feature": "animations-css",
     "parent_feature_name": "Animations (CSS)",
@@ -3721,48 +3554,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-animations-2/"
     ]
   },
-  "api.AnimationEvent.animation": {
-    "parent_feature": "animations-css-animation-accessors",
-    "parent_feature_name": "Animation accessors",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "151",
-        "chrome_android": "151",
-        "edge": "151",
-        "firefox": "152",
-        "firefox_android": "152",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-animations-2/#dom-animationevent-animation"
-    ]
-  },
-  "api.TransitionEvent.animation": {
-    "parent_feature": "animations-css-animation-accessors",
-    "parent_feature_name": "Animation accessors",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "151",
-        "chrome_android": "151",
-        "edge": "151",
-        "firefox": "152",
-        "firefox_android": "152",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-animations-2/#dom-animationevent-animation"
-    ]
-  },
   "api.Element.ariaBrailleLabel": {
     "parent_feature": "aria-attribute-reflection",
     "parent_feature_name": "ARIA attribute reflection",
@@ -3799,28 +3590,6 @@ export const bcdKeys = {
         "firefox_android": "125",
         "safari": "18",
         "safari_ios": "18"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/aria/#accessibilityroleandproperties-correspondence"
-    ]
-  },
-  "api.Element.ariaDescription": {
-    "parent_feature": "aria-attribute-reflection",
-    "parent_feature_name": "ARIA attribute reflection",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "83",
-        "chrome_android": "83",
-        "edge": "83",
-        "firefox": "119",
-        "firefox_android": "119",
-        "safari": "17.4",
-        "safari_ios": "17.4"
       }
     },
     "spec": [
@@ -3867,92 +3636,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/aria/#accessibilityroleandproperties-correspondence"
-    ]
-  },
-  "api.Document.ariaNotify": {
-    "parent_feature": "arianotify",
-    "parent_feature_name": "ariaNotify()",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "141",
-        "chrome_android": "141",
-        "edge": "141",
-        "firefox": "150",
-        "firefox_android": "150",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/aria/#ARIANotifyMixin"
-    ]
-  },
-  "api.Element.ariaNotify": {
-    "parent_feature": "arianotify",
-    "parent_feature_name": "ariaNotify()",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "141",
-        "chrome_android": "141",
-        "edge": "141",
-        "firefox": "150",
-        "firefox_android": "150",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/aria/#ARIANotifyMixin"
-    ]
-  },
-  "javascript.builtins.Map.groupBy": {
-    "parent_feature": "array-group",
-    "parent_feature_name": "Array grouping",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "117",
-        "chrome_android": "117",
-        "edge": "117",
-        "firefox": "119",
-        "firefox_android": "119",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/abstract-operations.html#sec-groupby"
-    ]
-  },
-  "javascript.builtins.Object.groupBy": {
-    "parent_feature": "array-group",
-    "parent_feature_name": "Array grouping",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "117",
-        "chrome_android": "117",
-        "edge": "117",
-        "firefox": "119",
-        "firefox_android": "119",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/abstract-operations.html#sec-groupby"
     ]
   },
   "api.Clipboard.read": {
@@ -4151,48 +3834,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/clipboard-apis/#async-clipboard-api"
-    ]
-  },
-  "api.ReadableStream.@@asyncIterator": {
-    "parent_feature": "async-iterable-streams",
-    "parent_feature_name": "Asynchronously iterable streams",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "124",
-        "chrome_android": "124",
-        "edge": "124",
-        "firefox": "110",
-        "firefox_android": "110",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://streams.spec.whatwg.org/#rs-asynciterator"
-    ]
-  },
-  "api.ReadableStream.values": {
-    "parent_feature": "async-iterable-streams",
-    "parent_feature_name": "Asynchronously iterable streams",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "124",
-        "chrome_android": "124",
-        "edge": "124",
-        "firefox": "110",
-        "firefox_android": "110",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://streams.spec.whatwg.org/#rs-asynciterator"
     ]
   },
   "css.types.attr.attr-name_accepts_namespaces": {
@@ -4568,70 +4209,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://webaudio.github.io/web-audio-api/#AudioWorklet"
-    ]
-  },
-  "api.HTMLElement.autocorrect": {
-    "parent_feature": "autocorrect",
-    "parent_feature_name": "autocorrect",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-11",
-      "support": {
-        "chrome": "153",
-        "chrome_android": "153",
-        "edge": "153",
-        "firefox": "136",
-        "firefox_android": "136",
-        "safari": "14.1",
-        "safari_ios": "14.5"
-      }
-    },
-    "spec": [
-      "https://html.spec.whatwg.org/multipage/interaction.html#autocorrection"
-    ]
-  },
-  "html.global_attributes.autocorrect": {
-    "parent_feature": "autocorrect",
-    "parent_feature_name": "autocorrect",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-11",
-      "support": {
-        "chrome": "153",
-        "chrome_android": "153",
-        "edge": "153",
-        "firefox": "136",
-        "firefox_android": "136",
-        "safari": "14.1",
-        "safari_ios": "14.5"
-      }
-    },
-    "spec": [
-      "https://html.spec.whatwg.org/multipage/interaction.html#autocorrection"
-    ]
-  },
-  "css.selectors.backdrop.inherit_from_originating_element": {
-    "parent_feature": "backdrop",
-    "parent_feature_name": "::backdrop",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "122",
-        "chrome_android": "122",
-        "edge": "122",
-        "firefox": "120",
-        "firefox_android": "120",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-position-4/#backdrop"
     ]
   },
   "css.properties.backdrop-filter": {
@@ -5420,155 +4997,6 @@ export const bcdKeys = {
       "https://github.com/WICG/html-in-canvas/blob/main/README.md"
     ]
   },
-  "css.selectors.attribute.case_sensitive_modifier": {
-    "parent_feature": "case-sensitive-attributes",
-    "parent_feature_name": "Case-sensitive attribute selector",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "66",
-        "firefox_android": "66",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/selectors-4/#attribute-case"
-    ]
-  },
-  "api.Element.checkVisibility": {
-    "parent_feature": "check-visibility",
-    "parent_feature_name": "checkVisibility()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "105",
-        "chrome_android": "105",
-        "edge": "105",
-        "firefox": "106",
-        "firefox_android": "106",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/cssom-view-1/#dom-element-checkvisibility"
-    ]
-  },
-  "api.Element.checkVisibility.options_checkOpacity_parameter": {
-    "parent_feature": "check-visibility",
-    "parent_feature_name": "checkVisibility()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "105",
-        "chrome_android": "105",
-        "edge": "105",
-        "firefox": "106",
-        "firefox_android": "106",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/cssom-view-1/#dom-element-checkvisibility"
-    ]
-  },
-  "api.Element.checkVisibility.options_checkVisibilityCSS_parameter": {
-    "parent_feature": "check-visibility",
-    "parent_feature_name": "checkVisibility()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "105",
-        "chrome_android": "105",
-        "edge": "105",
-        "firefox": "106",
-        "firefox_android": "106",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/cssom-view-1/#dom-element-checkvisibility"
-    ]
-  },
-  "api.Element.checkVisibility.options_contentVisibilityAuto_parameter": {
-    "parent_feature": "check-visibility",
-    "parent_feature_name": "checkVisibility()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "121",
-        "chrome_android": "121",
-        "edge": "121",
-        "firefox": "122",
-        "firefox_android": "122",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/cssom-view-1/#dom-element-checkvisibility"
-    ]
-  },
-  "api.Element.checkVisibility.options_opacityProperty_parameter": {
-    "parent_feature": "check-visibility",
-    "parent_feature_name": "checkVisibility()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "121",
-        "chrome_android": "121",
-        "edge": "121",
-        "firefox": "122",
-        "firefox_android": "122",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/cssom-view-1/#dom-element-checkvisibility"
-    ]
-  },
-  "api.Element.checkVisibility.options_visibilityProperty_parameter": {
-    "parent_feature": "check-visibility",
-    "parent_feature_name": "checkVisibility()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "121",
-        "chrome_android": "121",
-        "edge": "121",
-        "firefox": "122",
-        "firefox_android": "122",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/cssom-view-1/#dom-element-checkvisibility"
-    ]
-  },
   "api.ClipboardItem.type_web": {
     "parent_feature": "clipboard-custom-format",
     "parent_feature_name": "Custom formats for clipboard items",
@@ -5749,23 +5177,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/interaction.html#close-requests-and-close-watchers"
-    ]
-  },
-  "css.types.color.color-mix.variadic_color_arguments": {
-    "parent_feature": "color-mix-variadic",
-    "parent_feature_name": "color-mix() with three or more colors",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "150",
-        "firefox_android": "150",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-color-5/#color-mix"
     ]
   },
   "html.elements.link.rel.compression-dictionary": {
@@ -13277,96 +12688,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-overflow-4/#overflow-string"
     ]
   },
-  "css.properties.appearance.base-select": {
-    "parent_feature": "customizable-select",
-    "parent_feature_name": "Customizable <select>",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "135",
-        "chrome_android": "135",
-        "edge": "135",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://open-ui.org/components/customizableselect/"
-    ]
-  },
-  "css.selectors.checkmark": {
-    "parent_feature": "customizable-select",
-    "parent_feature_name": "Customizable <select>",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://open-ui.org/components/customizableselect/"
-    ]
-  },
-  "css.selectors.picker": {
-    "parent_feature": "customizable-select",
-    "parent_feature_name": "Customizable <select>",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "135",
-        "chrome_android": "135",
-        "edge": "135",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://open-ui.org/components/customizableselect/"
-    ]
-  },
-  "css.selectors.picker-icon": {
-    "parent_feature": "customizable-select",
-    "parent_feature_name": "Customizable <select>",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "133",
-        "chrome_android": "133",
-        "edge": "133",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://open-ui.org/components/customizableselect/"
-    ]
-  },
-  "html.elements.selectedcontent": {
-    "parent_feature": "customizable-select",
-    "parent_feature_name": "Customizable <select>",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "135",
-        "chrome_android": "135",
-        "edge": "135",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://open-ui.org/components/customizableselect/"
-    ]
-  },
   "api.HTMLInstallElement.HTMLInstallElement": {
     "parent_feature": "customized-built-in-elements",
     "parent_feature_name": "Customized built-in elements",
@@ -13440,27 +12761,6 @@ export const bcdKeys = {
         "firefox_android": "128",
         "safari": "18",
         "safari_ios": "18"
-      }
-    },
-    "spec": [
-      "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode"
-    ]
-  },
-  "api.HTMLTemplateElement.shadowRootSlotAssignment": {
-    "parent_feature": "declarative-shadow-dom",
-    "parent_feature_name": "Declarative shadow DOM",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "152",
-        "chrome_android": "152",
-        "edge": "152",
-        "firefox": "151",
-        "firefox_android": "151",
-        "safari": "27",
-        "safari_ios": "27"
       }
     },
     "spec": [
@@ -14223,24 +13523,6 @@ export const bcdKeys = {
       "https://registry.khronos.org/webgl/extensions/EXT_texture_norm16/"
     ]
   },
-  "api.CredentialsContainer.get.identity_option": {
-    "parent_feature": "fedcm",
-    "parent_feature_name": "Federated credential management",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "108",
-        "chrome_android": "108",
-        "edge": "108",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c-fedid.github.io/FedCM/"
-    ]
-  },
   "api.Request.duplex": {
     "parent_feature": "fetch",
     "parent_feature_name": "Fetch",
@@ -14260,6 +13542,204 @@ export const bcdKeys = {
     },
     "spec": [
       "https://fetch.spec.whatwg.org/"
+    ]
+  },
+  "api.HTMLImageElement.fetchPriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "102",
+        "chrome_android": "102",
+        "edge": "102",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "api.HTMLLinkElement.fetchPriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "102",
+        "chrome_android": "102",
+        "edge": "102",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "api.HTMLScriptElement.fetchPriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "102",
+        "chrome_android": "102",
+        "edge": "102",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "api.Request.Request.options_parameter.priority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "101",
+        "chrome_android": "101",
+        "edge": "101",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "api.fetch.options_parameter.priority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "101",
+        "chrome_android": "101",
+        "edge": "101",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "html.elements.img.fetchpriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "101",
+        "chrome_android": "101",
+        "edge": "101",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "html.elements.link.fetchpriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "101",
+        "chrome_android": "101",
+        "edge": "101",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "html.elements.script.fetchpriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "101",
+        "chrome_android": "101",
+        "edge": "101",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
+    ]
+  },
+  "http.headers.Link.fetchpriority": {
+    "parent_feature": "fetch-priority",
+    "parent_feature_name": "Fetch priority",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "103",
+        "chrome_android": "103",
+        "edge": "103",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "17.2",
+        "safari_ios": "17.2"
+      }
+    },
+    "spec": [
+      "https://fetch.spec.whatwg.org/#request-priority",
+      "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes"
     ]
   },
   "api.Request.Request.options_parameter.body.accepts_readablestream": {
@@ -14391,23 +13871,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-forms-1/#selectordef-field-content"
     ]
   },
-  "css.selectors.first-letter.dutch_ij_digraph": {
-    "parent_feature": "first-letter",
-    "parent_feature_name": "::first-letter",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "87",
-        "firefox_android": "87",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-pseudo-4/#first-letter-pseudo"
-    ]
-  },
   "css.properties.align-content.safe": {
     "parent_feature": "flexbox",
     "parent_feature_name": "Flexbox",
@@ -14528,24 +13991,6 @@ export const bcdKeys = {
         "firefox_android": "63",
         "safari": "17.6",
         "safari_ios": "17.6"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-flexbox-1/"
-    ]
-  },
-  "css.properties.flex-basis.stretch": {
-    "parent_feature": "flexbox",
-    "parent_feature_name": "Flexbox",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
       }
     },
     "spec": [
@@ -15222,339 +14667,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-fonts-4/#font-variant-emoji-prop"
-    ]
-  },
-  "api.CSSFontFaceDescriptors.fontWidth": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "26",
-        "safari_ios": "26"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.at-rules.font-face.font-width": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.condensed": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.expanded": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.extra-condensed": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.extra-expanded": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.normal": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.semi-condensed": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.semi-expanded": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.ultra-condensed": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "css.properties.font-width.ultra-expanded": {
-    "parent_feature": "font-width",
-    "parent_feature_name": "font-width",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "18.4",
-        "safari_ios": "18.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-fonts-4/#font-width-prop"
-    ]
-  },
-  "api.Window.requestResize": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "css.properties.frame-sizing": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "css.properties.frame-sizing.auto": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "css.properties.frame-sizing.content-block-size": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "css.properties.frame-sizing.content-height": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "css.properties.frame-sizing.content-inline-size": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "css.properties.frame-sizing.content-width": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
-    ]
-  },
-  "html.elements.meta.name.responsive-embedded-sizing": {
-    "parent_feature": "frame-sizing",
-    "parent_feature_name": "Responsive iframes",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "154",
-        "chrome_android": "154",
-        "edge": "154"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing"
     ]
   },
   "api.CSSFunctionDeclarations": {
@@ -18391,27 +17503,6 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-color-5/#light-dark"
     ]
   },
-  "css.types.color.light-dark.image_value": {
-    "parent_feature": "light-dark-image",
-    "parent_feature_name": "light-dark() image values",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "150",
-        "chrome_android": "150",
-        "edge": "150",
-        "firefox": "150",
-        "firefox_android": "150",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-color-5/#typedef-light-dark-image"
-    ]
-  },
   "css.properties.line-clamp": {
     "parent_feature": "line-clamp",
     "parent_feature_name": "line-clamp",
@@ -18878,6 +17969,69 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/mathml-core/#the-a-element"
+    ]
+  },
+  "api.MediaStreamTrack.getCapabilities": {
+    "parent_feature": "media-capture",
+    "parent_feature_name": "Media capture",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "59",
+        "chrome_android": "59",
+        "edge": "12",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "11",
+        "safari_ios": "11"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mediacapture-main/"
+    ]
+  },
+  "api.Permissions.permission_camera": {
+    "parent_feature": "media-capture",
+    "parent_feature_name": "Media capture",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "64",
+        "chrome_android": "64",
+        "edge": "79",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "16",
+        "safari_ios": "16"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mediacapture-main/"
+    ]
+  },
+  "api.Permissions.permission_microphone": {
+    "parent_feature": "media-capture",
+    "parent_feature_name": "Media capture",
+    "parent_feature_baseline": "high",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "64",
+        "chrome_android": "64",
+        "edge": "79",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "16",
+        "safari_ios": "16"
+      }
+    },
+    "spec": [
+      "https://w3c.github.io/mediacapture-main/"
     ]
   },
   "css.selectors.buffering": {
@@ -20802,91 +19956,6 @@ export const bcdKeys = {
       "https://html.spec.whatwg.org/multipage/canvas.html#the-offscreencanvas-interface"
     ]
   },
-  "css.properties.overflow-anchor": {
-    "parent_feature": "overflow-anchor",
-    "parent_feature_name": "overflow-anchor",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "56",
-        "chrome_android": "56",
-        "edge": "79",
-        "firefox": "66",
-        "firefox_android": "66",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-scroll-anchoring-1/#exclusion-api"
-    ]
-  },
-  "css.properties.overflow-anchor.auto": {
-    "parent_feature": "overflow-anchor",
-    "parent_feature_name": "overflow-anchor",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "56",
-        "chrome_android": "56",
-        "edge": "79",
-        "firefox": "66",
-        "firefox_android": "66",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-scroll-anchoring-1/#exclusion-api"
-    ]
-  },
-  "css.properties.overflow-anchor.none": {
-    "parent_feature": "overflow-anchor",
-    "parent_feature_name": "overflow-anchor",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "56",
-        "chrome_android": "56",
-        "edge": "79",
-        "firefox": "66",
-        "firefox_android": "66",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-scroll-anchoring-1/#exclusion-api"
-    ]
-  },
-  "css.properties.paint-order": {
-    "parent_feature": "paint-order",
-    "parent_feature_name": "paint-order",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-22",
-      "baseline_low_date": "2024-03-22",
-      "support": {
-        "chrome": "123",
-        "chrome_android": "123",
-        "edge": "123",
-        "firefox": "60",
-        "firefox_android": "60",
-        "safari": "11",
-        "safari_ios": "11"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/svgwg/svg2-draft/painting.html#PaintOrder"
-    ]
-  },
   "api.HTMLButtonElement.popoverTargetAction": {
     "parent_feature": "popover",
     "parent_feature_name": "Popover",
@@ -21325,49 +20394,6 @@ export const bcdKeys = {
       "https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint"
     ]
   },
-  "css.types.progress": {
-    "parent_feature": "progress-function",
-    "parent_feature_name": "progress()",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-01",
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "26",
-        "safari_ios": "26"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-values-5/#progress"
-    ]
-  },
-  "javascript.builtins.Promise.withResolvers": {
-    "parent_feature": "promise-withresolvers",
-    "parent_feature_name": "Promise.withResolvers()",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "119",
-        "chrome_android": "119",
-        "edge": "119",
-        "firefox": "121",
-        "firefox_android": "121",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.withResolvers"
-    ]
-  },
   "css.types.random": {
     "parent_feature": "random-function",
     "parent_feature_name": "random()",
@@ -21529,23 +20555,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-values-5/#random-item"
-    ]
-  },
-  "api.ReadableStream.from_static": {
-    "parent_feature": "readablestream-from",
-    "parent_feature_name": "ReadableStream.from()",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "117",
-        "firefox_android": "117",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://streams.spec.whatwg.org/#rs-from"
     ]
   },
   "api.SVGFEImageElement.referrerPolicy": {
@@ -22086,6 +21095,48 @@ export const bcdKeys = {
       "https://w3c.github.io/reporting/"
     ]
   },
+  "api.HTMLVideoElement.cancelVideoFrameCallback": {
+    "parent_feature": "request-video-frame-callback",
+    "parent_feature_name": "requestVideoFrameCallback()",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "83",
+        "chrome_android": "83",
+        "edge": "83",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/video-rvfc/"
+    ]
+  },
+  "api.HTMLVideoElement.requestVideoFrameCallback": {
+    "parent_feature": "request-video-frame-callback",
+    "parent_feature_name": "requestVideoFrameCallback()",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "83",
+        "chrome_android": "83",
+        "edge": "83",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "15.4",
+        "safari_ios": "15.4"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/video-rvfc/"
+    ]
+  },
   "javascript.builtins.ArrayBuffer.ArrayBuffer.maxByteLength_option": {
     "parent_feature": "resizable-buffers",
     "parent_feature_name": "Resizable buffers",
@@ -22356,27 +21407,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://html.spec.whatwg.org/multipage/webappapis.html#fetch-a-single-module-script"
-    ]
-  },
-  "css.types.global_keywords.revert-rule": {
-    "parent_feature": "revert-rule",
-    "parent_feature_name": "revert-rule",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "148",
-        "chrome_android": "148",
-        "edge": "148",
-        "firefox": "150",
-        "firefox_android": "150",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-cascade-5/#revert-rule-keyword"
     ]
   },
   "css.types.color.rgb.mixed_type_parameters": {
@@ -22704,24 +21734,6 @@ export const bcdKeys = {
       "https://dom.spec.whatwg.org/#element-custom-element-registry"
     ]
   },
-  "api.MediaDevices.getDisplayMedia": {
-    "parent_feature": "screen-capture",
-    "parent_feature_name": "Screen capture",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "72",
-        "edge": "79",
-        "firefox": "33",
-        "safari": "13",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/mediacapture-screen-share/"
-    ]
-  },
   "api.Permissions.permission_screen-wake-lock": {
     "parent_feature": "screen-wake-lock",
     "parent_feature_name": "Screen wake lock",
@@ -22764,54 +21776,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/screen-wake-lock/"
-    ]
-  },
-  "css.properties.scroll-axis-lock": {
-    "parent_feature": "scroll-axis-lock",
-    "parent_feature_name": "scroll-axis-lock",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "153",
-        "chrome_android": "153",
-        "edge": "153"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-overflow-5/#scroll-axis-locking"
-    ]
-  },
-  "css.properties.scroll-axis-lock.auto": {
-    "parent_feature": "scroll-axis-lock",
-    "parent_feature_name": "scroll-axis-lock",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "153",
-        "chrome_android": "153",
-        "edge": "153"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-overflow-5/#scroll-axis-locking"
-    ]
-  },
-  "css.properties.scroll-axis-lock.none": {
-    "parent_feature": "scroll-axis-lock",
-    "parent_feature_name": "scroll-axis-lock",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "153",
-        "chrome_android": "153",
-        "edge": "153"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-overflow-5/#scroll-axis-locking"
     ]
   },
   "api.ScrollTimeline": {
@@ -23582,6 +22546,27 @@ export const bcdKeys = {
       "https://drafts.csswg.org/css-scroll-snap-1/#valdef-scroll-snap-type-pair"
     ]
   },
+  "html.elements.a.text_fragments": {
+    "parent_feature": "scroll-to-text-fragment",
+    "parent_feature_name": "Scroll to text fragment",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-01",
+      "support": {
+        "chrome": "80",
+        "chrome_android": "80",
+        "edge": "80",
+        "firefox": "131",
+        "firefox_android": "131",
+        "safari": "16.1",
+        "safari_ios": "16.1"
+      }
+    },
+    "spec": [
+      "https://wicg.github.io/scroll-to-text-fragment/"
+    ]
+  },
   "api.HTMLInputElement.selectionchange_event": {
     "parent_feature": "selection-api",
     "parent_feature_name": "Selection",
@@ -23637,60 +22622,6 @@ export const bcdKeys = {
         "firefox": "preview",
         "safari": "15.4",
         "safari_ios": "15.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/ServiceWorker/"
-    ]
-  },
-  "api.InstallEvent": {
-    "parent_feature": "service-workers-static-routes",
-    "parent_feature_name": "Service workers static routing",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "40",
-        "chrome_android": "40",
-        "edge": "17",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/ServiceWorker/"
-    ]
-  },
-  "api.InstallEvent.InstallEvent": {
-    "parent_feature": "service-workers-static-routes",
-    "parent_feature_name": "Service workers static routing",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "40",
-        "chrome_android": "40",
-        "edge": "79",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/ServiceWorker/"
-    ]
-  },
-  "api.InstallEvent.addRoutes": {
-    "parent_feature": "service-workers-static-routes",
-    "parent_feature_name": "Service workers static routing",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "123",
-        "chrome_android": "123",
-        "edge": "123",
-        "safari": "27",
-        "safari_ios": "27"
       }
     },
     "spec": [
@@ -25526,114 +24457,6 @@ export const bcdKeys = {
       "https://html.spec.whatwg.org/multipage/custom-elements.html#custom-state-pseudo-class"
     ]
   },
-  "css.properties.height.stretch": {
-    "parent_feature": "stretch",
-    "parent_feature_name": "stretch",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#stretch-fit-sizing"
-    ]
-  },
-  "css.properties.max-height.stretch": {
-    "parent_feature": "stretch",
-    "parent_feature_name": "stretch",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#stretch-fit-sizing"
-    ]
-  },
-  "css.properties.max-width.stretch": {
-    "parent_feature": "stretch",
-    "parent_feature_name": "stretch",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#stretch-fit-sizing"
-    ]
-  },
-  "css.properties.min-height.stretch": {
-    "parent_feature": "stretch",
-    "parent_feature_name": "stretch",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#stretch-fit-sizing"
-    ]
-  },
-  "css.properties.min-width.stretch": {
-    "parent_feature": "stretch",
-    "parent_feature_name": "stretch",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#stretch-fit-sizing"
-    ]
-  },
-  "css.properties.width.stretch": {
-    "parent_feature": "stretch",
-    "parent_feature_name": "stretch",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "138",
-        "chrome_android": "138",
-        "edge": "138",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-sizing-4/#stretch-fit-sizing"
-    ]
-  },
   "css.types.if.style.range_syntax": {
     "parent_feature": "style-query-range-syntax",
     "parent_feature_name": "Range syntax for style queries",
@@ -25791,50 +24614,6 @@ export const bcdKeys = {
       "https://w3c.github.io/svgwg/svg2-draft/"
     ]
   },
-  "css.properties.rx": {
-    "parent_feature": "svg",
-    "parent_feature_name": "SVG",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "43",
-        "chrome_android": "43",
-        "edge": "79",
-        "firefox": "69",
-        "firefox_android": "79",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/svgwg/svg2-draft/"
-    ]
-  },
-  "css.properties.ry": {
-    "parent_feature": "svg",
-    "parent_feature_name": "SVG",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "43",
-        "chrome_android": "43",
-        "edge": "79",
-        "firefox": "69",
-        "firefox_android": "79",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/svgwg/svg2-draft/"
-    ]
-  },
   "svg.elements.textPath.path": {
     "parent_feature": "svg",
     "parent_feature_name": "SVG",
@@ -25850,90 +24629,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/svgwg/svg2-draft/"
-    ]
-  },
-  "svg.elements.use.omit_external_fragment": {
-    "parent_feature": "svg",
-    "parent_feature_name": "SVG",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/svgwg/svg2-draft/"
-    ]
-  },
-  "api.SVGFESpecularLightingElement.kernelUnitLengthX": {
-    "parent_feature": "svg-filters",
-    "parent_feature_name": "SVG filters",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "45",
-        "chrome_android": "45",
-        "edge": "12",
-        "firefox": "3",
-        "firefox_android": "4",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/filter-effects-1/"
-    ]
-  },
-  "api.SVGFESpecularLightingElement.kernelUnitLengthY": {
-    "parent_feature": "svg-filters",
-    "parent_feature_name": "SVG filters",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "45",
-        "chrome_android": "45",
-        "edge": "12",
-        "firefox": "3",
-        "firefox_android": "4",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/filter-effects-1/"
-    ]
-  },
-  "svg.elements.feSpecularLighting.kernelUnitLength": {
-    "parent_feature": "svg-filters",
-    "parent_feature_name": "SVG filters",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "45",
-        "chrome_android": "45",
-        "edge": "79",
-        "firefox": "3",
-        "firefox_android": "4",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/filter-effects-1/"
     ]
   },
   "css.properties.list-style-type.symbols": {
@@ -31096,45 +29791,6 @@ export const bcdKeys = {
       "https://tc39.es/proposal-temporal/"
     ]
   },
-  "css.properties.text-autospace.insert": {
-    "parent_feature": "text-autospace",
-    "parent_feature_name": "text-autospace",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "145",
-        "firefox_android": "145",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#text-autospace-property"
-    ]
-  },
-  "css.properties.text-decoration-thickness.percentage": {
-    "parent_feature": "text-decoration",
-    "parent_feature_name": "text-decoration",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "89",
-        "chrome_android": "89",
-        "edge": "89",
-        "firefox": "74",
-        "firefox_android": "79",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-decor-4/#line-decoration"
-    ]
-  },
   "css.properties.text-decoration-inset": {
     "parent_feature": "text-decoration-inset",
     "parent_feature_name": "text-decoration-inset",
@@ -31198,87 +29854,172 @@ export const bcdKeys = {
       "https://tc39.es/proposal-import-text/"
     ]
   },
-  "css.properties.text-transform.dutch_ij_digraph": {
-    "parent_feature": "text-transform",
-    "parent_feature_name": "text-transform",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "firefox": "14",
-        "firefox_android": "14",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#text-transform-property"
-    ]
-  },
-  "css.properties.text-wrap": {
+  "css.properties.text-wrap-mode": {
     "parent_feature": "text-wrap",
     "parent_feature_name": "text-wrap",
     "parent_feature_baseline": "low",
     "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
       "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "firefox": "124",
+        "firefox_android": "124",
+        "safari": "17.4",
+        "safari_ios": "17.4"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+    ]
+  },
+  "css.properties.text-wrap-mode.nowrap": {
+    "parent_feature": "text-wrap",
+    "parent_feature_name": "text-wrap",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "firefox": "124",
+        "firefox_android": "124",
+        "safari": "17.4",
+        "safari_ios": "17.4"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+    ]
+  },
+  "css.properties.text-wrap-mode.wrap": {
+    "parent_feature": "text-wrap",
+    "parent_feature_name": "text-wrap",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "firefox": "124",
+        "firefox_android": "124",
+        "safari": "17.4",
+        "safari_ios": "17.4"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+    ]
+  },
+  "css.properties.text-wrap-style": {
+    "parent_feature": "text-wrap",
+    "parent_feature_name": "text-wrap",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "firefox": "124",
+        "firefox_android": "124",
+        "safari": "17.5",
+        "safari_ios": "17.5"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+    ]
+  },
+  "css.properties.text-wrap-style.auto": {
+    "parent_feature": "text-wrap",
+    "parent_feature_name": "text-wrap",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "firefox": "124",
+        "firefox_android": "124",
+        "safari": "17.5",
+        "safari_ios": "17.5"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+    ]
+  },
+  "css.properties.text-wrap-style.stable": {
+    "parent_feature": "text-wrap",
+    "parent_feature_name": "text-wrap",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
+        "firefox": "124",
+        "firefox_android": "124",
+        "safari": "17.5",
+        "safari_ios": "17.5"
+      }
+    },
+    "spec": [
+      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+    ]
+  },
+  "css.properties.text-wrap.stable": {
+    "parent_feature": "text-wrap",
+    "parent_feature_name": "text-wrap",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
+      "support": {
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
         "firefox": "121",
         "firefox_android": "121",
-        "safari": "17.4",
-        "safari_ios": "17.4"
+        "safari": "17.5",
+        "safari_ios": "17.5"
       }
     },
     "spec": [
       "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
     ]
   },
-  "css.properties.text-wrap.nowrap": {
-    "parent_feature": "text-wrap",
-    "parent_feature_name": "text-wrap",
-    "parent_feature_baseline": "low",
+  "css.properties.text-wrap-style.balance": {
+    "parent_feature": "text-wrap-balance",
+    "parent_feature_name": "text-wrap: balance",
+    "parent_feature_baseline": "high",
     "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
+      "baseline": "low",
+      "baseline_low_date": "2024-10-17",
       "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
+        "chrome": "130",
+        "chrome_android": "130",
+        "edge": "130",
         "firefox": "124",
         "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
+        "safari": "17.5",
+        "safari_ios": "17.5"
       }
     },
     "spec": [
-      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
-    ]
-  },
-  "css.properties.text-wrap.wrap": {
-    "parent_feature": "text-wrap",
-    "parent_feature_name": "text-wrap",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#text-wrap-shorthand"
+      "https://drafts.csswg.org/css-text-4/#valdef-text-wrap-style-balance"
     ]
   },
   "css.properties.text-wrap.balance": {
@@ -31301,114 +30042,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/css-text-4/#valdef-text-wrap-style-balance"
-    ]
-  },
-  "javascript.operators.await.top_level": {
-    "parent_feature": "top-level-await",
-    "parent_feature_name": "Top-level await",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "89",
-        "chrome_android": "89",
-        "edge": "89",
-        "firefox": "89",
-        "firefox_android": "89",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/ecmascript-language-functions-and-classes.html#sec-async-function-definitions"
-    ]
-  },
-  "javascript.builtins.ArrayBuffer.detached": {
-    "parent_feature": "transferable-arraybuffer",
-    "parent_feature_name": "Transferable ArrayBuffer",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "122",
-        "firefox_android": "122",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/structured-data.html#sec-arraybuffer.prototype.transfer"
-    ]
-  },
-  "javascript.builtins.ArrayBuffer.transfer": {
-    "parent_feature": "transferable-arraybuffer",
-    "parent_feature_name": "Transferable ArrayBuffer",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "122",
-        "firefox_android": "122",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/structured-data.html#sec-arraybuffer.prototype.transfer"
-    ]
-  },
-  "javascript.builtins.ArrayBuffer.transferToFixedLength": {
-    "parent_feature": "transferable-arraybuffer",
-    "parent_feature_name": "Transferable ArrayBuffer",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "122",
-        "firefox_android": "122",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://tc39.es/ecma262/multipage/structured-data.html#sec-arraybuffer.prototype.transfer"
-    ]
-  },
-  "api.ReadableStream.transferable": {
-    "parent_feature": "transferable-streams",
-    "parent_feature_name": "Transferable streams",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "87",
-        "chrome_android": "87",
-        "edge": "87",
-        "firefox": "103",
-        "firefox_android": "103",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://streams.spec.whatwg.org/#rs-transfer"
     ]
   },
   "css.properties.transform-box.content-box": {
@@ -32029,154 +30662,6 @@ export const bcdKeys = {
       "https://github.com/WebAssembly/exception-handling/blob/main/proposals/exception-handling/legacy/Exceptions.md"
     ]
   },
-  "webassembly.extended-constant-expressions": {
-    "parent_feature": "wasm-extended-constant-expressions",
-    "parent_feature_name": "Extended constant expressions (WebAssembly)",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-05",
-      "baseline_low_date": "2024-03-05",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "112",
-        "firefox_android": "112",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/extended-const/core/bikeshed/"
-    ]
-  },
-  "webassembly.api.SuspendError": {
-    "parent_feature": "wasm-jspi",
-    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "firefox": "153",
-        "firefox_android": "153",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/js-promise-integration/js-api/"
-    ]
-  },
-  "webassembly.api.SuspendError.SuspendError": {
-    "parent_feature": "wasm-jspi",
-    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "firefox": "153",
-        "firefox_android": "153",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/js-promise-integration/js-api/"
-    ]
-  },
-  "webassembly.api.Suspending": {
-    "parent_feature": "wasm-jspi",
-    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "firefox": "153",
-        "firefox_android": "153",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/js-promise-integration/js-api/"
-    ]
-  },
-  "webassembly.api.Suspending.Suspending": {
-    "parent_feature": "wasm-jspi",
-    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "firefox": "153",
-        "firefox_android": "153",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/js-promise-integration/js-api/"
-    ]
-  },
-  "webassembly.api.promising_static": {
-    "parent_feature": "wasm-jspi",
-    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "firefox": "153",
-        "firefox_android": "153",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/js-promise-integration/js-api/"
-    ]
-  },
-  "webassembly.jspi": {
-    "parent_feature": "wasm-jspi",
-    "parent_feature_name": "JavaScript promise integration (WebAssembly)",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "137",
-        "chrome_android": "137",
-        "edge": "137",
-        "firefox": "153",
-        "firefox_android": "153",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://webassembly.github.io/js-promise-integration/js-api/"
-    ]
-  },
   "webassembly.memory64": {
     "parent_feature": "wasm-memory64",
     "parent_feature_name": "Memory64 (WebAssembly)",
@@ -32591,24 +31076,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://drafts.csswg.org/web-animations-1/"
-    ]
-  },
-  "api.CredentialsContainer.get.otp_option": {
-    "parent_feature": "web-otp",
-    "parent_feature_name": "WebOTP",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "93",
-        "chrome_android": "84",
-        "edge": "93",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://wicg.github.io/web-otp/"
     ]
   },
   "api.ImageDecoder": {
@@ -33604,6 +32071,49 @@ export const bcdKeys = {
       "https://w3c.github.io/webdriver-bidi/"
     ]
   },
+  "api.WebGLRenderingContext.drawingBufferColorSpace": {
+    "parent_feature": "webgl-color-management",
+    "parent_feature_name": "Color management for WebGL",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "104",
+        "chrome_android": "104",
+        "edge": "104",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://registry.khronos.org/webgl/specs/latest/1.0/#DOM-WebGLRenderingContext-drawingBufferColorSpace",
+      "https://registry.khronos.org/webgl/specs/latest/1.0/#DOM-WebGLRenderingContext-unpackColorSpace"
+    ]
+  },
+  "api.WebGL2RenderingContext.drawingBufferColorSpace": {
+    "parent_feature": "webgl2-color-management",
+    "parent_feature_name": "Color management for WebGL2",
+    "parent_feature_baseline": "low",
+    "status": {
+      "baseline": "low",
+      "baseline_low_date": "2024-10-29",
+      "support": {
+        "chrome": "104",
+        "chrome_android": "104",
+        "edge": "104",
+        "firefox": "132",
+        "firefox_android": "132",
+        "safari": "16.4",
+        "safari_ios": "16.4"
+      }
+    },
+    "spec": [
+      "https://registry.khronos.org/webgl/specs/latest/2.0/"
+    ]
+  },
   "api.GPUAdapterInfo.subgroupMaxSize": {
     "parent_feature": "webgpu",
     "parent_feature_name": "WebGPU",
@@ -33668,24 +32178,6 @@ export const bcdKeys = {
         "chrome_android": "144",
         "edge": "144",
         "safari": "preview"
-      }
-    },
-    "spec": [
-      "https://gpuweb.github.io/gpuweb/"
-    ]
-  },
-  "api.GPUDevice.uncapturederror_event": {
-    "parent_feature": "webgpu",
-    "parent_feature_name": "WebGPU",
-    "parent_feature_baseline": false,
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "144",
-        "chrome_android": "121",
-        "edge": "144",
-        "safari": "27",
-        "safari_ios": "27"
       }
     },
     "spec": [
@@ -34221,27 +32713,6 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-pc/"
     ]
   },
-  "api.RTCRtpReceiver.jitterBufferTarget": {
-    "parent_feature": "webrtc",
-    "parent_feature_name": "WebRTC",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-14",
-      "support": {
-        "chrome": "124",
-        "chrome_android": "124",
-        "edge": "124",
-        "firefox": "115",
-        "firefox_android": "115",
-        "safari": "27",
-        "safari_ios": "27"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-pc/"
-    ]
-  },
   "api.RTCRtpSender.getParameters.return_object_property_codecs": {
     "parent_feature": "webrtc",
     "parent_feature_name": "WebRTC",
@@ -34407,24 +32878,6 @@ export const bcdKeys = {
       "https://w3c.github.io/webrtc-stats/"
     ]
   },
-  "api.RTCStatsReport.type_transport.selectedCandidatePairChanges": {
-    "parent_feature": "webrtc-stats",
-    "parent_feature_name": "WebRTC statistics",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": false,
-      "support": {
-        "chrome": "80",
-        "chrome_android": "80",
-        "edge": "80",
-        "firefox": "155",
-        "firefox_android": "155"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webrtc-stats/"
-    ]
-  },
   "api.WebSocket.WebSocket.url_parameter_http_https_relative": {
     "parent_feature": "websockets",
     "parent_feature_name": "WebSockets",
@@ -34445,27 +32898,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://websockets.spec.whatwg.org/"
-    ]
-  },
-  "api.WebTransport.WebTransport.options_protocols_parameter": {
-    "parent_feature": "webtransport",
-    "parent_feature_name": "WebTransport",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-01",
-      "support": {
-        "chrome": "143",
-        "chrome_android": "143",
-        "edge": "143",
-        "firefox": "155",
-        "firefox_android": "155",
-        "safari": "26.4",
-        "safari_ios": "26.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webtransport/"
     ]
   },
   "api.WebTransport.congestionControl": {
@@ -34502,27 +32934,6 @@ export const bcdKeys = {
         "edge": "160",
         "firefox": "158",
         "firefox_android": "158",
-        "safari": "26.4",
-        "safari_ios": "26.4"
-      }
-    },
-    "spec": [
-      "https://w3c.github.io/webtransport/"
-    ]
-  },
-  "api.WebTransport.protocol": {
-    "parent_feature": "webtransport",
-    "parent_feature_name": "WebTransport",
-    "parent_feature_baseline": "low",
-    "status": {
-      "baseline": "low",
-      "baseline_low_date": "2026-09-01",
-      "support": {
-        "chrome": "143",
-        "chrome_android": "143",
-        "edge": "143",
-        "firefox": "155",
-        "firefox_android": "155",
         "safari": "26.4",
         "safari_ios": "26.4"
       }
@@ -34719,116 +33130,6 @@ export const bcdKeys = {
     },
     "spec": [
       "https://w3c.github.io/webvtt/"
-    ]
-  },
-  "css.properties.white-space-collapse": {
-    "parent_feature": "white-space-collapse",
-    "parent_feature_name": "white-space-collapse",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#white-space-collapsing"
-    ]
-  },
-  "css.properties.white-space-collapse.break-spaces": {
-    "parent_feature": "white-space-collapse",
-    "parent_feature_name": "white-space-collapse",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#white-space-collapsing"
-    ]
-  },
-  "css.properties.white-space-collapse.collapse": {
-    "parent_feature": "white-space-collapse",
-    "parent_feature_name": "white-space-collapse",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#white-space-collapsing"
-    ]
-  },
-  "css.properties.white-space-collapse.preserve": {
-    "parent_feature": "white-space-collapse",
-    "parent_feature_name": "white-space-collapse",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#white-space-collapsing"
-    ]
-  },
-  "css.properties.white-space-collapse.preserve-breaks": {
-    "parent_feature": "white-space-collapse",
-    "parent_feature_name": "white-space-collapse",
-    "parent_feature_baseline": "high",
-    "status": {
-      "baseline": "high",
-      "baseline_high_date": "2026-09-19",
-      "baseline_low_date": "2024-03-19",
-      "support": {
-        "chrome": "114",
-        "chrome_android": "114",
-        "edge": "114",
-        "firefox": "124",
-        "firefox_android": "124",
-        "safari": "17.4",
-        "safari_ios": "17.4"
-      }
-    },
-    "spec": [
-      "https://drafts.csswg.org/css-text-4/#white-space-collapsing"
     ]
   },
   "css.properties.white-space-trim": {
